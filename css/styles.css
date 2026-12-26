@@ -91,7 +91,7 @@ main {
 .hero img {
   max-width: 100%;
   height: auto;
-  max-height: 200px;
+  max-height: 240px;
   border-radius: 4px;
 }
 
@@ -100,12 +100,36 @@ main {
   color: var(--michigan-blue);
 }
 
+.highlights ul {
+  list-style: none;
+  padding: 0;
+}
+
+.highlights li {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.highlights a {
+  color: var(--michigan-blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.highlights a:hover {
+  color: var(--maize);
+  text-decoration: underline;
+}
+
 /* Tables */
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: 1rem 0;
+  margin: 1rem 0 2rem 0;
   font-size: 0.95rem;
+  overflow-x: auto;
+  display: block;
 }
 
 th {
@@ -159,4 +183,11 @@ footer {
   font-size: 0.85rem;
   border-top: 1px solid var(--border);
   margin-top: 2rem;
+}
+
+.footer-motorhome {
+  display: block;
+  margin: 0 auto 0.5rem auto;
+  max-height: 60px;
+  border-radius: 4px;
 }
