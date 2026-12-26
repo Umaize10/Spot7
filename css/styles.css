@@ -1,0 +1,162 @@
+/* Spot 7 styles */
+:root {
+  --michigan-blue: #00274C;
+  --maize: #FFCB05;
+  --light-bg: #ffffff;
+  --text: #1a1a1a;
+  --table-alt: #f4f6f8;
+  --border: #d0d7de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--light-bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  background: var(--michigan-blue);
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.block-m {
+  height: 48px;
+  width: auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+nav {
+  background: #001a33;
+  padding: 0.5rem 1rem;
+  overflow-x: auto;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+  white-space: nowrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--maize);
+  border-bottom-color: var(--maize);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Title area with motorhome */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  max-height: 200px;
+  border-radius: 4px;
+}
+
+.hero h2 {
+  margin: 0 0 0.5rem 0;
+  color: var(--michigan-blue);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+th {
+  background: var(--michigan-blue);
+  color: white;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--michigan-blue);
+}
+
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+}
+
+tr:nth-child(even) {
+  background: var(--table-alt);
+}
+
+td.number, th.number {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav ul {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  table {
+    font-size: 0.85rem;
+  }
+  th, td {
+    padding: 0.4rem 0.5rem;
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #666;
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+  margin-top: 2rem;
+}
