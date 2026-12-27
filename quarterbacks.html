@@ -24,27 +24,37 @@
   <main>
     <h2>Quarterbacks</h2>
     <h3>Starting Quarterbacks (1969–Present)</h3>
-    <table>
-      <thead>
-        <tr>
-          <th>Season(s) Started</th>
-          <th>Player Name</th>
-          <th>W–L Record</th>
-          <th>Comp/Att</th>
-          <th>Comp %</th>
-          <th>Pass Yards</th>
-          <th>Pass TDs</th>
-          <th>INTs</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="8">Data will be added in a later phase.</td></tr>
-      </tbody>
-    </table>
+    <div id="qb-table"></div>
+    <p class="footnote">Unverified values are shown as "unverified". Full Comp/Att and Comp % not available in current data set.</p>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
     <div>Spot 7 · Michigan Football Fan Site</div>
   </footer>
+  <script src="js/data-loader.js"></script>
+  <script>
+    loadJSON("data/historical/quarterbacks.json").then(data => {
+      const container = document.getElementById("qb-table");
+      if (!data || !data.seasons) {
+        showError("qb-table", "Quarterback data could not be loaded.");
+        return;
+      }
+      let html = `<table><thead><tr>
+        <th>Season</th><th>Player Name</th><th>Starts</th>
+        <th class="number">Pass Yards</th><th class="number">Pass TDs</th>
+      </tr></thead><tbody>`;
+      data.seasons.forEach(s => {
+        html += `<tr>
+          <td>${s.season}</td>
+          <td>${s.primary_qb || ""}</td>
+          <td>${s.starts || ""}</td>
+          <td class="number">${s.pass_yards || ""}</td>
+          <td class="number">${s.td || ""}</td>
+        </tr>`;
+      });
+      html += "</tbody></table>";
+      container.innerHTML = html;
+    });
+  </script>
 </body>
 </html>
