@@ -1,32 +1,190 @@
 {
   "metadata": {
-    "source": "Wikipedia Michigan statistical leaders + MLive + MGoBlue",
-    "date_compiled": "2026-12-26",
-    "notes": "Tackles and sacks from historical records. Interceptions and punting partially verified. Sack tracking consistent from ~1980s."
+    "sources": [
+      "2026 Michigan Football Record Book (MGoBlue), career leaders: tackles, sacks, interceptions, punting average",
+      "Official U-M statistics archive season punting tables, 1969-2026, summed for career punts and yards",
+      "Official U-M statistics archive player career pages, interception return yards and touchdowns",
+      "Bentley Historical Library season pages, defensive starting lineups, for tackle leaders' positions"
+    ],
+    "date_compiled": "2026-12-26"
   },
   "tackles": [
-    {"rank": 1, "player": "Ron Simpkins", "tackles": 516, "years": "1976-1979"},
-    {"rank": 2, "player": "Jarrett Irons", "tackles": 440, "years": "1993-1996"},
-    {"rank": 3, "player": "Erick Anderson", "tackles": 428, "years": "1988-1991"},
-    {"rank": 4, "player": "Paul Girgash", "tackles": 414, "years": "1979-1982"},
-    {"rank": 5, "player": "Mike Mallory", "tackles": 396, "years": "1982-1985"}
+    {
+      "rank": 1,
+      "player": "Ron Simpkins",
+      "years": "1976-1979",
+      "position": "Inside linebacker",
+      "tackles": 516
+    },
+    {
+      "rank": 2,
+      "player": "Jarrett Irons",
+      "years": "1993-1996",
+      "position": "Inside linebacker",
+      "tackles": 440
+    },
+    {
+      "rank": 3,
+      "player": "Erick Anderson",
+      "years": "1988-1991",
+      "position": "Inside linebacker",
+      "tackles": 428
+    },
+    {
+      "rank": 4,
+      "player": "Paul Girgash",
+      "years": "1979-1982",
+      "position": "Inside linebacker",
+      "tackles": 414
+    },
+    {
+      "rank": 5,
+      "player": "Mike Mallory",
+      "years": "1982-1985",
+      "position": "Inside linebacker",
+      "tackles": 396
+    }
   ],
   "interceptions": [
-    {"rank": 1, "player": "Tom Curtis", "ints": 25, "years": "1967-1969"},
-    {"rank": 2, "player": "Charles Woodson", "ints": 18, "years": "1995-1997"},
-    {"rank": 3, "player": "Wally Teninga", "ints": 13, "years": "1945-1949"},
-    {"rank": 4, "player": "Gene Derricotte", "ints": 12, "years": "1944-1948"},
-    {"rank": 5, "player": "Brad Cochran", "ints": 12, "years": "1982-1985"}
+    {
+      "rank": 1,
+      "player": "Tom Curtis",
+      "years": "1967-1969",
+      "interceptions": 25,
+      "return_yards": 431,
+      "return_tds": 0
+    },
+    {
+      "rank": 2,
+      "player": "Charles Woodson",
+      "years": "1995-1997",
+      "interceptions": 18,
+      "return_yards": 81,
+      "return_tds": 0
+    },
+    {
+      "rank": 3,
+      "player": "Wally Teninga",
+      "years": "1945-1949",
+      "interceptions": 13,
+      "return_yards": null,
+      "return_tds": null
+    },
+    {
+      "rank": 4,
+      "player": "Gene Derricotte",
+      "years": "1944-1948",
+      "interceptions": 12,
+      "return_yards": null,
+      "return_tds": null
+    },
+    {
+      "rank": 4,
+      "player": "Brad Cochran",
+      "years": "1982-1985",
+      "interceptions": 12,
+      "return_yards": 103,
+      "return_tds": 0
+    },
+    {
+      "rank": 4,
+      "player": "Leon Hall",
+      "years": "2003-2006",
+      "interceptions": 12,
+      "return_yards": 23,
+      "return_tds": 0
+    }
   ],
   "sacks": [
-    {"rank": 1, "player": "Mark Messner", "sacks": 36.0, "years": "1985-1988"},
-    {"rank": 2, "player": "Brandon Graham", "sacks": 29.5, "years": "2006-2009"},
-    {"rank": 3, "player": "James Hall", "sacks": 25.0, "years": "1996-1999"},
-    {"rank": 4, "player": "Chris Hutchinson", "sacks": 24.0, "years": "1989-1992"},
-    {"rank": 5, "player": "Jason Horn", "sacks": 24.0, "years": "1992-1995"}
+    {
+      "rank": 1,
+      "player": "Mark Messner",
+      "years": "1985-1988",
+      "sacks": 36
+    },
+    {
+      "rank": 2,
+      "player": "Brandon Graham",
+      "years": "2006-2009",
+      "sacks": 29.5
+    },
+    {
+      "rank": 3,
+      "player": "James Hall",
+      "years": "1996-1999",
+      "sacks": 25
+    },
+    {
+      "rank": 4,
+      "player": "Chris Hutchinson",
+      "years": "1989-1992",
+      "sacks": 24
+    },
+    {
+      "rank": 4,
+      "player": "Jason Horn",
+      "years": "1992-1995",
+      "sacks": 24
+    },
+    {
+      "rank": 4,
+      "player": "Glen Steele",
+      "years": "1995-1997",
+      "sacks": 24
+    },
+    {
+      "rank": 4,
+      "player": "LaMarr Woodley",
+      "years": "2003-2006",
+      "sacks": 24
+    }
   ],
-  "punting": {
-    "note": "unverified - min-punts qualifier required; full list not extracted in this pass",
-    "status": "unverified"
+  "punting": [
+    {
+      "rank": 1,
+      "player": "Will Hart",
+      "years": "2017-2020",
+      "punts": 111,
+      "punting_yards": 4917,
+      "average": 44.3
+    },
+    {
+      "rank": 2,
+      "player": "Tommy Doman",
+      "years": "2021-2024",
+      "punts": 103,
+      "punting_yards": 4475,
+      "average": 43.4
+    },
+    {
+      "rank": 3,
+      "player": "Brad Robbins",
+      "years": "2017-2022",
+      "punts": 179,
+      "punting_yards": 7698,
+      "average": 43
+    },
+    {
+      "rank": 4,
+      "player": "Monte Robbins",
+      "years": "1984-1987",
+      "punts": 200,
+      "punting_yards": 8562,
+      "average": 42.8
+    },
+    {
+      "rank": 5,
+      "player": "Zoltan Mesko",
+      "years": "2006-2009",
+      "punts": 252,
+      "punting_yards": 10703,
+      "average": 42.5
+    }
+  ],
+  "footnotes": {
+    "tackles": "Career tackle totals are the official Michigan record book figures (record book tackle lists begin in 1966). Tackle totals from the official statistics archive's season pages run lower than the record book for some players, so the record book is used here.",
+    "interceptions": "Program all-time list as reported by the official Michigan record book, so it includes Wally Teninga (1945-1949) and Gene Derricotte (1944-1948). Return yards and touchdowns for those two are not available in the official statistics archive, so they are shown as a dash. Three players are tied for fourth with 12 interceptions.",
+    "sacks": "Official sack tracking began in the late 1970s/early 1980s; the record book lists career sacks since 1980. Four players are tied for fourth with 24 sacks.",
+    "punting": "Ranked by punting average. The official record book requires a minimum of 75 career punts to qualify. Career punts and yards are summed from the official season punting tables."
   }
 }

@@ -1,19 +1,82 @@
 {
   "metadata": {
-    "source": "Wikipedia Michigan Stadium page + SI.com + Bentley",
+    "sources": [
+      "Bentley Historical Library season pages, home-game attendance, 1969-2022 and 2025",
+      "Official U-M cumulative season statistics, game attendance, 2023, 2024 and 2026"
+    ],
     "date_compiled": "2026-12-26",
-    "notes": "Top 10 largest crowds at Michigan Stadium. Confirmed multiple sources."
+    "notes": "Top 10 home crowds at Michigan Stadium, 1969-2026. No home game from 2023 through 2026 reached the No. 10 figure (largest since 2022: 111,373 vs. Ohio State, Nov. 29, 2025)."
   },
   "top10": [
-    {"rank": 1, "attendance": 115109, "date": "2013-09-07", "opponent": "Notre Dame", "score": "Michigan 41, Notre Dame 30"},
-    {"rank": 2, "attendance": 114804, "date": "2011-09-10", "opponent": "Notre Dame", "score": "Michigan 35, Notre Dame 31"},
-    {"rank": 3, "attendance": 114132, "date": "2011-11-26", "opponent": "Ohio State", "score": "Michigan 40, Ohio State 34"},
-    {"rank": 4, "attendance": 113833, "date": "2012-10-20", "opponent": "Michigan State", "score": "Michigan 12, Michigan State 10"},
-    {"rank": 5, "attendance": 113718, "date": "2011-11-19", "opponent": "Nebraska", "score": "Michigan 45, Nebraska 17"},
-    {"rank": 6, "attendance": 113511, "date": "2013-11-30", "opponent": "Ohio State", "score": "Michigan 41, Ohio State 42"},
-    {"rank": 7, "attendance": 113090, "date": "2010-09-04", "opponent": "Connecticut", "score": "Michigan 30, Connecticut 10"},
-    {"rank": 8, "attendance": 113085, "date": "2014-10-11", "opponent": "Penn State", "score": "Michigan 18, Penn State 13"},
-    {"rank": 9, "attendance": 113065, "date": "2010-10-09", "opponent": "Michigan State", "score": "Michigan 17, Michigan State 34"},
-    {"rank": 10, "attendance": 113016, "date": "2012-11-17", "opponent": "Iowa", "score": "Michigan 42, Iowa 17"}
+    {
+      "rank": 1,
+      "attendance": 115109,
+      "date": "September 7, 2013",
+      "opponent": "Notre Dame",
+      "result": "W 41-30"
+    },
+    {
+      "rank": 2,
+      "attendance": 114804,
+      "date": "September 10, 2011",
+      "opponent": "Notre Dame",
+      "result": "W 35-31"
+    },
+    {
+      "rank": 3,
+      "attendance": 114132,
+      "date": "November 26, 2011",
+      "opponent": "Ohio State",
+      "result": "W 40-34"
+    },
+    {
+      "rank": 4,
+      "attendance": 113833,
+      "date": "October 20, 2012",
+      "opponent": "Michigan State",
+      "result": "W 12-10"
+    },
+    {
+      "rank": 5,
+      "attendance": 113718,
+      "date": "November 19, 2011",
+      "opponent": "Nebraska",
+      "result": "W 45-17"
+    },
+    {
+      "rank": 6,
+      "attendance": 113511,
+      "date": "November 30, 2013",
+      "opponent": "Ohio State",
+      "result": "L 41-42"
+    },
+    {
+      "rank": 7,
+      "attendance": 113090,
+      "date": "September 4, 2010",
+      "opponent": "Connecticut",
+      "result": "W 30-10"
+    },
+    {
+      "rank": 8,
+      "attendance": 113085,
+      "date": "October 11, 2014",
+      "opponent": "Penn State",
+      "result": "W 18-13"
+    },
+    {
+      "rank": 9,
+      "attendance": 113065,
+      "date": "October 9, 2010",
+      "opponent": "Michigan State",
+      "result": "L 17-34"
+    },
+    {
+      "rank": 10,
+      "attendance": 113016,
+      "date": "November 17, 2012",
+      "opponent": "Iowa",
+      "result": "W 42-17"
+    }
   ]
 }

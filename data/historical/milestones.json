@@ -1,14 +1,1102 @@
 {
   "metadata": {
-    "source": "Bentley Historical Library + MGoBlue + Wikipedia",
+    "sources": [
+      "2026 Michigan Football media guide bowl history (MGoBlue)",
+      "Bentley Historical Library national championships page and season pages (All-Americans)",
+      "2026 Michigan Football media guide, Conqu'ring Heroes (All-Americans and national award winners)",
+      "Wikipedia season pages for 2023-2026 All-American honors"
+    ],
     "date_compiled": "2026-12-26"
   },
-  "national_titles": [
-    {"year": 1997, "coach": "Lloyd Carr", "record": "12-0", "notes": "Shared national title"},
-    {"year": 2023, "coach": "Jim Harbaugh", "record": "15-0", "notes": "CFP National Champions"}
+  "national_championships": [
+    {
+      "year": 1997,
+      "record": "12-0",
+      "coach": "Lloyd Carr",
+      "bowl_result": "Rose Bowl: W 21-16 vs. Washington State (shared national title; AP, NFF and FWAA)"
+    },
+    {
+      "year": 2023,
+      "record": "15-0",
+      "coach": "Jim Harbaugh",
+      "bowl_result": "CFP National Championship: W 34-13 vs. Washington"
+    }
   ],
-  "heisman": [
-    {"year": 1997, "player": "Charles Woodson", "position": "DB", "notes": "Only Michigan Heisman winner in era"}
+  "bowl_games": [
+    {
+      "season": 1969,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 3-10"
+    },
+    {
+      "season": 1971,
+      "bowl": "Rose Bowl",
+      "opponent": "Stanford",
+      "result": "L 12-13"
+    },
+    {
+      "season": 1975,
+      "bowl": "Orange Bowl",
+      "opponent": "Oklahoma",
+      "result": "L 6-14"
+    },
+    {
+      "season": 1976,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 6-14"
+    },
+    {
+      "season": 1977,
+      "bowl": "Rose Bowl",
+      "opponent": "Washington",
+      "result": "L 20-27"
+    },
+    {
+      "season": 1978,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 10-17"
+    },
+    {
+      "season": 1979,
+      "bowl": "Gator Bowl",
+      "opponent": "North Carolina",
+      "result": "L 15-17"
+    },
+    {
+      "season": 1980,
+      "bowl": "Rose Bowl",
+      "opponent": "Washington",
+      "result": "W 23-6"
+    },
+    {
+      "season": 1981,
+      "bowl": "Bluebonnet Bowl",
+      "opponent": "UCLA",
+      "result": "W 33-14"
+    },
+    {
+      "season": 1982,
+      "bowl": "Rose Bowl",
+      "opponent": "UCLA",
+      "result": "L 14-24"
+    },
+    {
+      "season": 1983,
+      "bowl": "Sugar Bowl",
+      "opponent": "Auburn",
+      "result": "L 7-9"
+    },
+    {
+      "season": 1984,
+      "bowl": "Holiday Bowl",
+      "opponent": "Brigham Young",
+      "result": "L 17-24"
+    },
+    {
+      "season": 1985,
+      "bowl": "Fiesta Bowl",
+      "opponent": "Nebraska",
+      "result": "W 27-23"
+    },
+    {
+      "season": 1986,
+      "bowl": "Rose Bowl",
+      "opponent": "Arizona State",
+      "result": "L 15-22"
+    },
+    {
+      "season": 1987,
+      "bowl": "Hall of Fame Bowl",
+      "opponent": "Alabama",
+      "result": "W 28-24"
+    },
+    {
+      "season": 1988,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "W 22-14"
+    },
+    {
+      "season": 1989,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 10-17"
+    },
+    {
+      "season": 1990,
+      "bowl": "Gator Bowl",
+      "opponent": "Mississippi",
+      "result": "W 35-3"
+    },
+    {
+      "season": 1991,
+      "bowl": "Rose Bowl",
+      "opponent": "Washington",
+      "result": "L 14-34"
+    },
+    {
+      "season": 1992,
+      "bowl": "Rose Bowl",
+      "opponent": "Washington",
+      "result": "W 38-31"
+    },
+    {
+      "season": 1993,
+      "bowl": "Hall of Fame Bowl",
+      "opponent": "North Carolina State",
+      "result": "W 42-7"
+    },
+    {
+      "season": 1994,
+      "bowl": "Holiday Bowl",
+      "opponent": "Colorado State",
+      "result": "W 24-14"
+    },
+    {
+      "season": 1995,
+      "bowl": "Alamo Bowl",
+      "opponent": "Texas A&M",
+      "result": "L 20-22"
+    },
+    {
+      "season": 1996,
+      "bowl": "Outback Bowl",
+      "opponent": "Alabama",
+      "result": "L 14-17"
+    },
+    {
+      "season": 1997,
+      "bowl": "Rose Bowl",
+      "opponent": "Washington State",
+      "result": "W 21-16"
+    },
+    {
+      "season": 1998,
+      "bowl": "Citrus Bowl",
+      "opponent": "Arkansas",
+      "result": "W 45-31"
+    },
+    {
+      "season": 1999,
+      "bowl": "Orange Bowl",
+      "opponent": "Alabama",
+      "result": "W 35-34 (OT)"
+    },
+    {
+      "season": 2000,
+      "bowl": "Citrus Bowl",
+      "opponent": "Auburn",
+      "result": "W 31-28"
+    },
+    {
+      "season": 2001,
+      "bowl": "Citrus Bowl",
+      "opponent": "Tennessee",
+      "result": "L 17-45"
+    },
+    {
+      "season": 2002,
+      "bowl": "Outback Bowl",
+      "opponent": "Florida",
+      "result": "W 38-30"
+    },
+    {
+      "season": 2003,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 14-28"
+    },
+    {
+      "season": 2004,
+      "bowl": "Rose Bowl",
+      "opponent": "Texas",
+      "result": "L 37-38"
+    },
+    {
+      "season": 2005,
+      "bowl": "Alamo Bowl",
+      "opponent": "Nebraska",
+      "result": "L 28-32"
+    },
+    {
+      "season": 2006,
+      "bowl": "Rose Bowl",
+      "opponent": "Southern California",
+      "result": "L 18-32"
+    },
+    {
+      "season": 2007,
+      "bowl": "Capital One Bowl",
+      "opponent": "Florida",
+      "result": "W 41-35"
+    },
+    {
+      "season": 2010,
+      "bowl": "Gator Bowl",
+      "opponent": "Mississippi State",
+      "result": "L 14-52"
+    },
+    {
+      "season": 2011,
+      "bowl": "Sugar Bowl",
+      "opponent": "Virginia Tech",
+      "result": "W 23-20 (OT)"
+    },
+    {
+      "season": 2012,
+      "bowl": "Outback Bowl",
+      "opponent": "South Carolina",
+      "result": "L 28-33"
+    },
+    {
+      "season": 2013,
+      "bowl": "Buffalo Wild Wings Bowl",
+      "opponent": "Kansas State",
+      "result": "L 14-31"
+    },
+    {
+      "season": 2015,
+      "bowl": "Citrus Bowl",
+      "opponent": "Florida",
+      "result": "W 41-7"
+    },
+    {
+      "season": 2016,
+      "bowl": "Orange Bowl",
+      "opponent": "Florida State",
+      "result": "L 32-33"
+    },
+    {
+      "season": 2017,
+      "bowl": "Outback Bowl",
+      "opponent": "South Carolina",
+      "result": "L 19-26"
+    },
+    {
+      "season": 2018,
+      "bowl": "Peach Bowl",
+      "opponent": "Florida",
+      "result": "L 15-41"
+    },
+    {
+      "season": 2019,
+      "bowl": "Citrus Bowl",
+      "opponent": "Alabama",
+      "result": "L 16-35"
+    },
+    {
+      "season": 2021,
+      "bowl": "Orange Bowl (CFP Semifinal)",
+      "opponent": "Georgia",
+      "result": "L 11-34"
+    },
+    {
+      "season": 2022,
+      "bowl": "Fiesta Bowl (CFP Semifinal)",
+      "opponent": "TCU",
+      "result": "L 45-51"
+    },
+    {
+      "season": 2023,
+      "bowl": "Rose Bowl (CFP Semifinal)",
+      "opponent": "Alabama",
+      "result": "W 27-20 (OT)"
+    },
+    {
+      "season": 2023,
+      "bowl": "CFP National Championship",
+      "opponent": "Washington",
+      "result": "W 34-13"
+    },
+    {
+      "season": 2024,
+      "bowl": "ReliaQuest Bowl",
+      "opponent": "Alabama",
+      "result": "W 19-13"
+    },
+    {
+      "season": 2025,
+      "bowl": "Citrus Bowl",
+      "opponent": "Texas",
+      "result": "L 27-41"
+    }
   ],
-  "conference_titles_since_1969": "Multiple under Schembechler (13), Carr (5), Harbaugh (3), etc. - full list on Bentley page"
+  "honors": [
+    {
+      "year": 1991,
+      "player": "Desmond Howard",
+      "position": "WR",
+      "honor": "Heisman Trophy"
+    },
+    {
+      "year": 1991,
+      "player": "Desmond Howard",
+      "position": "WR",
+      "honor": "Maxwell Award"
+    },
+    {
+      "year": 1991,
+      "player": "Desmond Howard",
+      "position": "WR",
+      "honor": "Walter Camp Award"
+    },
+    {
+      "year": 1991,
+      "player": "Erick Anderson",
+      "position": "LB",
+      "honor": "Butkus Award"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "DB",
+      "honor": "Heisman Trophy"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "DB",
+      "honor": "Walter Camp Award"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "DB",
+      "honor": "Bronko Nagurski Award"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "DB",
+      "honor": "Jim Thorpe Award"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "DB",
+      "honor": "Chuck Bednarik Award"
+    },
+    {
+      "year": 2003,
+      "player": "Chris Perry",
+      "position": "RB",
+      "honor": "Doak Walker Award"
+    },
+    {
+      "year": 2004,
+      "player": "Braylon Edwards",
+      "position": "WR",
+      "honor": "Biletnikoff Award"
+    },
+    {
+      "year": 2004,
+      "player": "David Baas",
+      "position": "C",
+      "honor": "Rimington Trophy (co-winner)"
+    },
+    {
+      "year": 2006,
+      "player": "LaMarr Woodley",
+      "position": "DE",
+      "honor": "Lombardi Award"
+    },
+    {
+      "year": 2006,
+      "player": "LaMarr Woodley",
+      "position": "DE",
+      "honor": "Ted Hendricks Award"
+    },
+    {
+      "year": 2011,
+      "player": "David Molk",
+      "position": "C",
+      "honor": "Rimington Trophy"
+    },
+    {
+      "year": 2016,
+      "player": "Jabrill Peppers",
+      "position": "LB",
+      "honor": "Lott IMPACT Trophy"
+    },
+    {
+      "year": 2016,
+      "player": "Jake Butt",
+      "position": "TE",
+      "honor": "John Mackey Award"
+    },
+    {
+      "year": 2021,
+      "player": "Aidan Hutchinson",
+      "position": "DE",
+      "honor": "Lombardi Award"
+    },
+    {
+      "year": 2021,
+      "player": "Aidan Hutchinson",
+      "position": "DE",
+      "honor": "Ted Hendricks Award"
+    },
+    {
+      "year": 2021,
+      "player": "Aidan Hutchinson",
+      "position": "DE",
+      "honor": "Lott IMPACT Trophy"
+    },
+    {
+      "year": 2021,
+      "player": "Jake Moody",
+      "position": "K",
+      "honor": "Lou Groza Award"
+    },
+    {
+      "year": 2022,
+      "player": "Olu Oluwatimi",
+      "position": "C",
+      "honor": "Rimington Trophy"
+    },
+    {
+      "year": 2022,
+      "player": "Olu Oluwatimi",
+      "position": "C",
+      "honor": "Outland Trophy"
+    },
+    {
+      "year": 2023,
+      "player": "Junior Colson",
+      "position": "LB",
+      "honor": "Lott IMPACT Trophy"
+    },
+    {
+      "year": 1969,
+      "player": "Jim Mandich",
+      "position": "End",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1969,
+      "player": "Tom Curtis",
+      "position": "Safety",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1970,
+      "player": "Dan Dierdorf",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1970,
+      "player": "Marty Huff",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1970,
+      "player": "Henry Hill",
+      "position": "Middle guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1971,
+      "player": "Mike Taylor",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1971,
+      "player": "Reggie McKenzie",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1971,
+      "player": "Billy Taylor",
+      "position": "Halfback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1971,
+      "player": "Thom Darden",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1972,
+      "player": "Randy Logan",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1972,
+      "player": "Paul Seymour",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1973,
+      "player": "Dave Gallagher",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1973,
+      "player": "Dave Brown",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1974,
+      "player": "Dave Brown",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1975,
+      "player": "Don Dufek Jr.",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1976,
+      "player": "Rob Lytle",
+      "position": "Running back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1976,
+      "player": "Calvin O'Neal",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1976,
+      "player": "Jim Smith",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1976,
+      "player": "Mark Donahue",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1977,
+      "player": "Mark Donahue",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1977,
+      "player": "John Anderson",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1977,
+      "player": "Walt Downing",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1978,
+      "player": "Rick Leach",
+      "position": "Quarterback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1979,
+      "player": "Curtis Greer",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1979,
+      "player": "Ron Simpkins",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1980,
+      "player": "Anthony Carter",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1980,
+      "player": "George Lilja",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1981,
+      "player": "Kurt Becker",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1981,
+      "player": "Ed Muransky",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1981,
+      "player": "Bubba Paris",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1981,
+      "player": "Butch Woolfolk",
+      "position": "Tailback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1981,
+      "player": "Anthony Carter",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1982,
+      "player": "Anthony Carter",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1983,
+      "player": "Stefan Humphries",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1983,
+      "player": "Tom Dixon",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1985,
+      "player": "Mike Hammerstein",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1985,
+      "player": "Brad Cochran",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1986,
+      "player": "Garland Rivers",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1986,
+      "player": "John Elliott",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1986,
+      "player": "Jim Harbaugh",
+      "position": "Quarterback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1987,
+      "player": "John Elliott",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1987,
+      "player": "Mark Messner",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1988,
+      "player": "Mark Messner",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1988,
+      "player": "John Vitale",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1989,
+      "player": "Tripp Welborne",
+      "position": "Safety",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1990,
+      "player": "Tripp Welborne",
+      "position": "Safety",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1990,
+      "player": "Dean Dingman",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1990,
+      "player": "Greg Skrepenak",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1991,
+      "player": "Erick Anderson",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1991,
+      "player": "Desmond Howard",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1991,
+      "player": "Matt Elliott",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1991,
+      "player": "Greg Skrepenak",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1992,
+      "player": "Joe Cocozzo",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1992,
+      "player": "Chris Hutchinson",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1992,
+      "player": "Derrick Alexander",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1994,
+      "player": "Remy Hamilton",
+      "position": "Kicker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1994,
+      "player": "Ty Law",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1995,
+      "player": "Jason Horn",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1995,
+      "player": "Jon Runyan",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1996,
+      "player": "Rod Payne",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1996,
+      "player": "Jarrett Irons",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1996,
+      "player": "William Carr",
+      "position": "Nose tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1996,
+      "player": "Charles Woodson",
+      "position": "Cornerback/Receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1997,
+      "player": "Charles Woodson",
+      "position": "Cornerback/Receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1997,
+      "player": "Glen Steele",
+      "position": "Defensive end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1997,
+      "player": "Jerame Tuman",
+      "position": "Tight end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1998,
+      "player": "Jon Jansen",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 1999,
+      "player": "Rob Renes",
+      "position": "Nose tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2000,
+      "player": "Steve Hutchinson",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2000,
+      "player": "David Terrell",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2001,
+      "player": "Larry Foote",
+      "position": "Inside linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2001,
+      "player": "Marquise Walker",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2002,
+      "player": "Bennie Joppru",
+      "position": "Tight end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2002,
+      "player": "Marlin Jackson",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2003,
+      "player": "Chris Perry",
+      "position": "Running back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2004,
+      "player": "David Baas",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2004,
+      "player": "Braylon Edwards",
+      "position": "Wide receiver",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2004,
+      "player": "Marlin Jackson",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2004,
+      "player": "Ernest Shazor",
+      "position": "Strong safety",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2006,
+      "player": "Leon Hall",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2006,
+      "player": "Jake Long",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2006,
+      "player": "LaMarr Woodley",
+      "position": "Defensive end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2007,
+      "player": "Jake Long",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2010,
+      "player": "Denard Robinson",
+      "position": "Quarterback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2011,
+      "player": "David Molk",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2012,
+      "player": "Taylor Lewan",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2013,
+      "player": "Taylor Lewan",
+      "position": "Offensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2015,
+      "player": "Jake Butt",
+      "position": "Tight end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2015,
+      "player": "Jourdan Lewis",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2016,
+      "player": "Jabrill Peppers",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2016,
+      "player": "Jourdan Lewis",
+      "position": "Cornerback",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2016,
+      "player": "Jake Butt",
+      "position": "Tight end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2017,
+      "player": "Maurice Hurst",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2018,
+      "player": "Devin Bush",
+      "position": "Linebacker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2021,
+      "player": "Aidan Hutchinson",
+      "position": "Defensive end",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2021,
+      "player": "Jake Moody",
+      "position": "Kicker",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2022,
+      "player": "Blake Corum",
+      "position": "Running back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2022,
+      "player": "Olu Oluwatimi",
+      "position": "Center",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2023,
+      "player": "Zak Zinter",
+      "position": "Offensive guard",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2023,
+      "player": "Blake Corum",
+      "position": "Running back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2023,
+      "player": "Mike Sainristil",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2023,
+      "player": "Will Johnson",
+      "position": "Defensive back",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2024,
+      "player": "Mason Graham",
+      "position": "Defensive tackle",
+      "honor": "First-team All-American"
+    },
+    {
+      "year": 2024,
+      "player": "Dominic Zvada",
+      "position": "Kicker",
+      "honor": "First-team All-American"
+    }
+  ],
+  "footnotes": [
+    "Bowl season is the season the game followed; January bowl games belong to the previous season. Michigan did not play a bowl game in the 1970, 1972, 1973, 1974, 2008, 2009, 2014, 2020 or 2026 seasons; after 2026 it withdrew from bowl consideration on Dec. 6, 2026.",
+    "All-Americans are first-team selections as listed by the Bentley Historical Library and the Michigan media guide. No first-team All-Americans are listed for 1984, 1993, 2005, 2008, 2009, 2014, 2019, 2020, 2025 or 2026.",
+    "Major awards lists winners only, from the 2026 Michigan media guide."
+  ]
 }
