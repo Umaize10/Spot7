@@ -161,7 +161,10 @@ td.number, th.number {
     text-align: center;
   }
   nav ul {
-    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    gap: 0.25rem 1rem;
     font-size: 0.9rem;
   }
   .hero {
