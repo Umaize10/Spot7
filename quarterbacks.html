@@ -25,7 +25,7 @@
     <h2>Quarterbacks</h2>
     <h3>Starting Quarterbacks (1969–Present)</h3>
     <div id="qb-table"></div>
-    <p class="footnote">Unverified values are shown as "unverified". Full Comp/Att and Comp % not available in current data set.</p>
+    <p class="footnote">Stats are from the official University of Michigan statistics archive, 1969–2026, and include bowl games. A — in the W–L column marks a split-start season where no single source lists that starter’s record.</p>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
@@ -39,17 +39,31 @@
         showError("qb-table", "Quarterback data could not be loaded.");
         return;
       }
+    const dash = "—";
+    const v = x => (x === null || x === undefined || x === "") ? dash : x;
+    const esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const pct = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1) + "%";
+    const avg = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1);
+    const frac = (a, b) => (a === null || a === undefined) && (b === null || b === undefined) ? dash : `${v(a)}/${v(b)}`;
       let html = `<table><thead><tr>
-        <th>Season</th><th>Player Name</th><th>Starts</th>
-        <th class="number">Pass Yards</th><th class="number">Pass TDs</th>
+        <th>Season</th><th>Player Name</th><th class="number">Starts</th><th>W–L as Starter</th>
+        <th class="number">Comp/Att</th><th class="number">Comp %</th>
+        <th class="number">Pass Yards</th><th class="number">Pass TDs</th><th class="number">INTs</th>
+        <th class="number">Rush Yards</th><th class="number">Rush TDs</th>
       </tr></thead><tbody>`;
       data.seasons.forEach(s => {
         html += `<tr>
-          <td>${s.season}</td>
-          <td>${s.primary_qb || ""}</td>
-          <td>${s.starts || ""}</td>
-          <td class="number">${s.pass_yards || ""}</td>
-          <td class="number">${s.td || ""}</td>
+          <td>${esc(s.season)}</td>
+          <td>${esc(v(s.primary_qb))}</td>
+          <td class="number">${esc(v(s.starts))}</td>
+          <td>${esc(v(s.wl_record_as_starter))}</td>
+          <td class="number">${esc(frac(s.completions, s.attempts))}</td>
+          <td class="number">${pct(s.completion_pct)}</td>
+          <td class="number">${esc(v(s.pass_yards))}</td>
+          <td class="number">${esc(v(s.td))}</td>
+          <td class="number">${esc(v(s.interceptions))}</td>
+          <td class="number">${esc(v(s.rushing_yards))}</td>
+          <td class="number">${esc(v(s.rushing_tds))}</td>
         </tr>`;
       });
       html += "</tbody></table>";

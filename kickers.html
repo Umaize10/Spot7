@@ -24,26 +24,45 @@
   <main>
     <h2>Kickers</h2>
     <h3>Starting Kickers (1969–Present)</h3>
-    <table>
-      <thead>
-        <tr>
-          <th>Season(s)</th>
-          <th>Player Name</th>
-          <th>FG Made/Att</th>
-          <th>FG %</th>
-          <th>Longest FG</th>
-          <th>XP Made/Att</th>
-          <th>Total Points</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="7">Data will be added in a later phase.</td></tr>
-      </tbody>
-    </table>
+    <div id="kickers-table"></div>
+    <p class="footnote">Stats are from the official University of Michigan statistics archive, 1969–2026, and include bowl games. Each season lists every player who attempted a field goal, plus PAT specialists who attempted at least 3 PAT kicks. Total Points = 3 × field goals made + PAT kicks made. A — means the value does not apply or the official table leaves the longest field goal blank (1984, 1985, 1986, 1988, 1993).</p>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
     <div>Spot 7 · Michigan Football Fan Site</div>
   </footer>
+  <script src="js/data-loader.js"></script>
+  <script>
+    loadJSON("data/historical/kickers.json").then(data => {
+      const container = document.getElementById("kickers-table");
+      if (!data || !data.seasons) {
+        showError("kickers-table", "Kicker data could not be loaded.");
+        return;
+      }
+    const dash = "—";
+    const v = x => (x === null || x === undefined || x === "") ? dash : x;
+    const esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const pct = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1) + "%";
+    const avg = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1);
+    const frac = (a, b) => (a === null || a === undefined) && (b === null || b === undefined) ? dash : `${v(a)}/${v(b)}`;
+      let html = `<table><thead><tr>
+        <th>Season</th><th>Player Name</th><th class="number">FG Made/Att</th><th class="number">FG %</th>
+        <th class="number">Longest FG</th><th class="number">XP Made/Att</th><th class="number">Total Points</th>
+      </tr></thead><tbody>`;
+      data.seasons.forEach(s => {
+        html += `<tr>
+          <td>${esc(s.season)}</td>
+          <td>${esc(v(s.player_name))}</td>
+          <td class="number">${esc(frac(s.fg_made, s.fg_att))}</td>
+          <td class="number">${pct(s.fg_pct)}</td>
+          <td class="number">${esc(v(s.longest_fg))}</td>
+          <td class="number">${esc(frac(s.xp_made, s.xp_att))}</td>
+          <td class="number">${esc(v(s.points))}</td>
+        </tr>`;
+      });
+      html += "</tbody></table>";
+      container.innerHTML = html;
+    });
+  </script>
 </body>
 </html>

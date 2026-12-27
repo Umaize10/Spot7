@@ -1,0 +1,1056 @@
+{
+  "metadata": {
+    "source": "University of Michigan official football statistics archive (statsarchive.ath.umich.edu season totals, includes bowl games)",
+    "source_url": "https://statsarchive.ath.umich.edu/VS-Football/footstart.php",
+    "date_compiled": "2026-12-26",
+    "seasons_covered": "1969-2026",
+    "season_2026_status": "Complete. Michigan finished 6-6 and withdrew from bowl consideration on December 6, 2026, so no 2026 bowl game will be played.",
+    "notes": "Top 2 players each season ranked by receiving yards. Ties broken by the order listed in the official table."
+  },
+  "seasons": [
+    {
+      "season": 1969,
+      "rank": 1,
+      "player_name": "Jim Mandich",
+      "receptions": 51,
+      "rec_yards": 676,
+      "yards_per_reception": 13.3,
+      "rec_tds": 4
+    },
+    {
+      "season": 1969,
+      "rank": 2,
+      "player_name": "Bill Harris",
+      "receptions": 15,
+      "rec_yards": 302,
+      "yards_per_reception": 20.1,
+      "rec_tds": 1
+    },
+    {
+      "season": 1970,
+      "rank": 1,
+      "player_name": "Paul Staroba",
+      "receptions": 35,
+      "rec_yards": 519,
+      "yards_per_reception": 14.8,
+      "rec_tds": 2
+    },
+    {
+      "season": 1970,
+      "rank": 2,
+      "player_name": "Glenn Doughty",
+      "receptions": 22,
+      "rec_yards": 298,
+      "yards_per_reception": 13.5,
+      "rec_tds": 0
+    },
+    {
+      "season": 1971,
+      "rank": 1,
+      "player_name": "Glenn Doughty",
+      "receptions": 16,
+      "rec_yards": 203,
+      "yards_per_reception": 12.7,
+      "rec_tds": 1
+    },
+    {
+      "season": 1971,
+      "rank": 2,
+      "player_name": "Bo Rather",
+      "receptions": 11,
+      "rec_yards": 181,
+      "yards_per_reception": 16.5,
+      "rec_tds": 2
+    },
+    {
+      "season": 1972,
+      "rank": 1,
+      "player_name": "Paul Seal",
+      "receptions": 18,
+      "rec_yards": 243,
+      "yards_per_reception": 13.5,
+      "rec_tds": 3
+    },
+    {
+      "season": 1972,
+      "rank": 2,
+      "player_name": "Bo Rather",
+      "receptions": 15,
+      "rec_yards": 197,
+      "yards_per_reception": 13.1,
+      "rec_tds": 2
+    },
+    {
+      "season": 1973,
+      "rank": 1,
+      "player_name": "Paul Seal",
+      "receptions": 14,
+      "rec_yards": 254,
+      "yards_per_reception": 18.1,
+      "rec_tds": 3
+    },
+    {
+      "season": 1973,
+      "rank": 2,
+      "player_name": "Clint Haslerig",
+      "receptions": 13,
+      "rec_yards": 210,
+      "yards_per_reception": 16.2,
+      "rec_tds": 1
+    },
+    {
+      "season": 1974,
+      "rank": 1,
+      "player_name": "Jim Smith",
+      "receptions": 21,
+      "rec_yards": 392,
+      "yards_per_reception": 18.7,
+      "rec_tds": 4
+    },
+    {
+      "season": 1974,
+      "rank": 2,
+      "player_name": "Gil Chapman",
+      "receptions": 23,
+      "rec_yards": 378,
+      "yards_per_reception": 16.4,
+      "rec_tds": 3
+    },
+    {
+      "season": 1975,
+      "rank": 1,
+      "player_name": "Jim Smith",
+      "receptions": 24,
+      "rec_yards": 553,
+      "yards_per_reception": 23.0,
+      "rec_tds": 4
+    },
+    {
+      "season": 1975,
+      "rank": 2,
+      "player_name": "Keith Johnson",
+      "receptions": 6,
+      "rec_yards": 130,
+      "yards_per_reception": 21.7,
+      "rec_tds": 0
+    },
+    {
+      "season": 1976,
+      "rank": 1,
+      "player_name": "Jim Smith",
+      "receptions": 26,
+      "rec_yards": 714,
+      "yards_per_reception": 27.5,
+      "rec_tds": 6
+    },
+    {
+      "season": 1976,
+      "rank": 2,
+      "player_name": "Rob Lytle",
+      "receptions": 9,
+      "rec_yards": 81,
+      "yards_per_reception": 9.0,
+      "rec_tds": 2
+    },
+    {
+      "season": 1977,
+      "rank": 1,
+      "player_name": "Ralph Clayton",
+      "receptions": 24,
+      "rec_yards": 477,
+      "yards_per_reception": 19.9,
+      "rec_tds": 2
+    },
+    {
+      "season": 1977,
+      "rank": 2,
+      "player_name": "Gene Johnson",
+      "receptions": 13,
+      "rec_yards": 187,
+      "yards_per_reception": 14.4,
+      "rec_tds": 3
+    },
+    {
+      "season": 1978,
+      "rank": 1,
+      "player_name": "Ralph Clayton",
+      "receptions": 25,
+      "rec_yards": 546,
+      "yards_per_reception": 21.8,
+      "rec_tds": 8
+    },
+    {
+      "season": 1978,
+      "rank": 2,
+      "player_name": "Doug Marsh",
+      "receptions": 19,
+      "rec_yards": 283,
+      "yards_per_reception": 14.9,
+      "rec_tds": 6
+    },
+    {
+      "season": 1979,
+      "rank": 1,
+      "player_name": "Doug Marsh",
+      "receptions": 33,
+      "rec_yards": 612,
+      "yards_per_reception": 18.5,
+      "rec_tds": 3
+    },
+    {
+      "season": 1979,
+      "rank": 2,
+      "player_name": "Anthony Carter",
+      "receptions": 17,
+      "rec_yards": 462,
+      "yards_per_reception": 27.2,
+      "rec_tds": 7
+    },
+    {
+      "season": 1980,
+      "rank": 1,
+      "player_name": "Anthony Carter",
+      "receptions": 51,
+      "rec_yards": 818,
+      "yards_per_reception": 16.0,
+      "rec_tds": 14
+    },
+    {
+      "season": 1980,
+      "rank": 2,
+      "player_name": "Alan Mitchell",
+      "receptions": 13,
+      "rec_yards": 225,
+      "yards_per_reception": 17.3,
+      "rec_tds": 0
+    },
+    {
+      "season": 1981,
+      "rank": 1,
+      "player_name": "Anthony Carter",
+      "receptions": 50,
+      "rec_yards": 952,
+      "yards_per_reception": 19.0,
+      "rec_tds": 8
+    },
+    {
+      "season": 1981,
+      "rank": 2,
+      "player_name": "Vince Bean",
+      "receptions": 16,
+      "rec_yards": 336,
+      "yards_per_reception": 21.0,
+      "rec_tds": 1
+    },
+    {
+      "season": 1982,
+      "rank": 1,
+      "player_name": "Anthony Carter",
+      "receptions": 43,
+      "rec_yards": 844,
+      "yards_per_reception": 19.6,
+      "rec_tds": 8
+    },
+    {
+      "season": 1982,
+      "rank": 2,
+      "player_name": "Craig Dunaway",
+      "receptions": 35,
+      "rec_yards": 488,
+      "yards_per_reception": 13.9,
+      "rec_tds": 3
+    },
+    {
+      "season": 1983,
+      "rank": 1,
+      "player_name": "Sim Nelson",
+      "receptions": 41,
+      "rec_yards": 494,
+      "yards_per_reception": 12.0,
+      "rec_tds": 3
+    },
+    {
+      "season": 1983,
+      "rank": 2,
+      "player_name": "Vince Bean",
+      "receptions": 29,
+      "rec_yards": 412,
+      "yards_per_reception": 14.2,
+      "rec_tds": 3
+    },
+    {
+      "season": 1984,
+      "rank": 1,
+      "player_name": "Sim Nelson",
+      "receptions": 40,
+      "rec_yards": 459,
+      "yards_per_reception": 11.5,
+      "rec_tds": 3
+    },
+    {
+      "season": 1984,
+      "rank": 2,
+      "player_name": "Vince Bean",
+      "receptions": 29,
+      "rec_yards": 445,
+      "yards_per_reception": 15.3,
+      "rec_tds": 2
+    },
+    {
+      "season": 1985,
+      "rank": 1,
+      "player_name": "Paul Jokisch",
+      "receptions": 37,
+      "rec_yards": 681,
+      "yards_per_reception": 18.4,
+      "rec_tds": 2
+    },
+    {
+      "season": 1985,
+      "rank": 2,
+      "player_name": "Eric Kattus",
+      "receptions": 38,
+      "rec_yards": 582,
+      "yards_per_reception": 15.3,
+      "rec_tds": 8
+    },
+    {
+      "season": 1986,
+      "rank": 1,
+      "player_name": "Ken Higgins",
+      "receptions": 33,
+      "rec_yards": 621,
+      "yards_per_reception": 18.8,
+      "rec_tds": 1
+    },
+    {
+      "season": 1986,
+      "rank": 2,
+      "player_name": "Greg McMurtry",
+      "receptions": 22,
+      "rec_yards": 508,
+      "yards_per_reception": 23.1,
+      "rec_tds": 0
+    },
+    {
+      "season": 1987,
+      "rank": 1,
+      "player_name": "Greg McMurtry",
+      "receptions": 21,
+      "rec_yards": 474,
+      "yards_per_reception": 22.6,
+      "rec_tds": 5
+    },
+    {
+      "season": 1987,
+      "rank": 2,
+      "player_name": "John Kolesar",
+      "receptions": 16,
+      "rec_yards": 331,
+      "yards_per_reception": 20.7,
+      "rec_tds": 4
+    },
+    {
+      "season": 1988,
+      "rank": 1,
+      "player_name": "Greg McMurtry",
+      "receptions": 27,
+      "rec_yards": 470,
+      "yards_per_reception": 17.4,
+      "rec_tds": 3
+    },
+    {
+      "season": 1988,
+      "rank": 2,
+      "player_name": "John Kolesar",
+      "receptions": 18,
+      "rec_yards": 356,
+      "yards_per_reception": 19.8,
+      "rec_tds": 3
+    },
+    {
+      "season": 1989,
+      "rank": 1,
+      "player_name": "Greg McMurtry",
+      "receptions": 41,
+      "rec_yards": 711,
+      "yards_per_reception": 17.3,
+      "rec_tds": 7
+    },
+    {
+      "season": 1989,
+      "rank": 2,
+      "player_name": "Chris Calloway",
+      "receptions": 31,
+      "rec_yards": 425,
+      "yards_per_reception": 13.7,
+      "rec_tds": 3
+    },
+    {
+      "season": 1990,
+      "rank": 1,
+      "player_name": "Desmond Howard",
+      "receptions": 63,
+      "rec_yards": 1025,
+      "yards_per_reception": 16.3,
+      "rec_tds": 11
+    },
+    {
+      "season": 1990,
+      "rank": 2,
+      "player_name": "Derrick Alexander",
+      "receptions": 31,
+      "rec_yards": 450,
+      "yards_per_reception": 14.5,
+      "rec_tds": 6
+    },
+    {
+      "season": 1991,
+      "rank": 1,
+      "player_name": "Desmond Howard",
+      "receptions": 62,
+      "rec_yards": 985,
+      "yards_per_reception": 15.9,
+      "rec_tds": 19
+    },
+    {
+      "season": 1991,
+      "rank": 2,
+      "player_name": "Yale VanDyne",
+      "receptions": 39,
+      "rec_yards": 500,
+      "yards_per_reception": 12.8,
+      "rec_tds": 2
+    },
+    {
+      "season": 1992,
+      "rank": 1,
+      "player_name": "Derrick Alexander",
+      "receptions": 50,
+      "rec_yards": 740,
+      "yards_per_reception": 14.8,
+      "rec_tds": 11
+    },
+    {
+      "season": 1992,
+      "rank": 2,
+      "player_name": "Tony McGee",
+      "receptions": 38,
+      "rec_yards": 467,
+      "yards_per_reception": 12.3,
+      "rec_tds": 6
+    },
+    {
+      "season": 1993,
+      "rank": 1,
+      "player_name": "Derrick Alexander",
+      "receptions": 35,
+      "rec_yards": 621,
+      "yards_per_reception": 17.7,
+      "rec_tds": 4
+    },
+    {
+      "season": 1993,
+      "rank": 2,
+      "player_name": "Amani Toomer",
+      "receptions": 29,
+      "rec_yards": 565,
+      "yards_per_reception": 19.5,
+      "rec_tds": 4
+    },
+    {
+      "season": 1994,
+      "rank": 1,
+      "player_name": "Amani Toomer",
+      "receptions": 54,
+      "rec_yards": 1096,
+      "yards_per_reception": 20.3,
+      "rec_tds": 6
+    },
+    {
+      "season": 1994,
+      "rank": 2,
+      "player_name": "Mercury Hayes",
+      "receptions": 36,
+      "rec_yards": 589,
+      "yards_per_reception": 16.4,
+      "rec_tds": 1
+    },
+    {
+      "season": 1995,
+      "rank": 1,
+      "player_name": "Mercury Hayes",
+      "receptions": 48,
+      "rec_yards": 923,
+      "yards_per_reception": 19.2,
+      "rec_tds": 4
+    },
+    {
+      "season": 1995,
+      "rank": 2,
+      "player_name": "Amani Toomer",
+      "receptions": 44,
+      "rec_yards": 758,
+      "yards_per_reception": 17.2,
+      "rec_tds": 7
+    },
+    {
+      "season": 1996,
+      "rank": 1,
+      "player_name": "Tai Streets",
+      "receptions": 44,
+      "rec_yards": 730,
+      "yards_per_reception": 16.6,
+      "rec_tds": 2
+    },
+    {
+      "season": 1996,
+      "rank": 2,
+      "player_name": "Jerame Tuman",
+      "receptions": 33,
+      "rec_yards": 524,
+      "yards_per_reception": 15.9,
+      "rec_tds": 5
+    },
+    {
+      "season": 1997,
+      "rank": 1,
+      "player_name": "Tai Streets",
+      "receptions": 28,
+      "rec_yards": 476,
+      "yards_per_reception": 17.0,
+      "rec_tds": 6
+    },
+    {
+      "season": 1997,
+      "rank": 2,
+      "player_name": "Jerame Tuman",
+      "receptions": 29,
+      "rec_yards": 437,
+      "yards_per_reception": 15.1,
+      "rec_tds": 5
+    },
+    {
+      "season": 1998,
+      "rank": 1,
+      "player_name": "Tai Streets",
+      "receptions": 67,
+      "rec_yards": 1035,
+      "yards_per_reception": 15.4,
+      "rec_tds": 11
+    },
+    {
+      "season": 1998,
+      "rank": 2,
+      "player_name": "Marcus Knight",
+      "receptions": 42,
+      "rec_yards": 603,
+      "yards_per_reception": 14.4,
+      "rec_tds": 1
+    },
+    {
+      "season": 1999,
+      "rank": 1,
+      "player_name": "David Terrell",
+      "receptions": 71,
+      "rec_yards": 1038,
+      "yards_per_reception": 14.6,
+      "rec_tds": 7
+    },
+    {
+      "season": 1999,
+      "rank": 2,
+      "player_name": "Marcus Knight",
+      "receptions": 39,
+      "rec_yards": 794,
+      "yards_per_reception": 20.4,
+      "rec_tds": 6
+    },
+    {
+      "season": 2000,
+      "rank": 1,
+      "player_name": "David Terrell",
+      "receptions": 67,
+      "rec_yards": 1130,
+      "yards_per_reception": 16.9,
+      "rec_tds": 14
+    },
+    {
+      "season": 2000,
+      "rank": 2,
+      "player_name": "Marquise Walker",
+      "receptions": 49,
+      "rec_yards": 699,
+      "yards_per_reception": 14.3,
+      "rec_tds": 4
+    },
+    {
+      "season": 2001,
+      "rank": 1,
+      "player_name": "Marquise Walker",
+      "receptions": 86,
+      "rec_yards": 1143,
+      "yards_per_reception": 13.3,
+      "rec_tds": 11
+    },
+    {
+      "season": 2001,
+      "rank": 2,
+      "player_name": "Bill Seymour",
+      "receptions": 27,
+      "rec_yards": 279,
+      "yards_per_reception": 10.3,
+      "rec_tds": 0
+    },
+    {
+      "season": 2002,
+      "rank": 1,
+      "player_name": "Braylon Edwards",
+      "receptions": 67,
+      "rec_yards": 1035,
+      "yards_per_reception": 15.4,
+      "rec_tds": 10
+    },
+    {
+      "season": 2002,
+      "rank": 2,
+      "player_name": "Bennie Joppru",
+      "receptions": 53,
+      "rec_yards": 579,
+      "yards_per_reception": 10.9,
+      "rec_tds": 5
+    },
+    {
+      "season": 2003,
+      "rank": 1,
+      "player_name": "Braylon Edwards",
+      "receptions": 85,
+      "rec_yards": 1138,
+      "yards_per_reception": 13.4,
+      "rec_tds": 14
+    },
+    {
+      "season": 2003,
+      "rank": 2,
+      "player_name": "Jason Avant",
+      "receptions": 47,
+      "rec_yards": 772,
+      "yards_per_reception": 16.4,
+      "rec_tds": 2
+    },
+    {
+      "season": 2004,
+      "rank": 1,
+      "player_name": "Braylon Edwards",
+      "receptions": 97,
+      "rec_yards": 1330,
+      "yards_per_reception": 13.7,
+      "rec_tds": 15
+    },
+    {
+      "season": 2004,
+      "rank": 2,
+      "player_name": "Jason Avant",
+      "receptions": 38,
+      "rec_yards": 447,
+      "yards_per_reception": 11.8,
+      "rec_tds": 3
+    },
+    {
+      "season": 2005,
+      "rank": 1,
+      "player_name": "Jason Avant",
+      "receptions": 82,
+      "rec_yards": 1007,
+      "yards_per_reception": 12.3,
+      "rec_tds": 8
+    },
+    {
+      "season": 2005,
+      "rank": 2,
+      "player_name": "Mario Manningham",
+      "receptions": 27,
+      "rec_yards": 433,
+      "yards_per_reception": 16.0,
+      "rec_tds": 6
+    },
+    {
+      "season": 2006,
+      "rank": 1,
+      "player_name": "Mario Manningham",
+      "receptions": 38,
+      "rec_yards": 703,
+      "yards_per_reception": 18.5,
+      "rec_tds": 9
+    },
+    {
+      "season": 2006,
+      "rank": 2,
+      "player_name": "Steve Breaston",
+      "receptions": 58,
+      "rec_yards": 670,
+      "yards_per_reception": 11.6,
+      "rec_tds": 2
+    },
+    {
+      "season": 2007,
+      "rank": 1,
+      "player_name": "Mario Manningham",
+      "receptions": 72,
+      "rec_yards": 1174,
+      "yards_per_reception": 16.3,
+      "rec_tds": 12
+    },
+    {
+      "season": 2007,
+      "rank": 2,
+      "player_name": "Adrian Arrington",
+      "receptions": 67,
+      "rec_yards": 882,
+      "yards_per_reception": 13.2,
+      "rec_tds": 8
+    },
+    {
+      "season": 2008,
+      "rank": 1,
+      "player_name": "Martavious Odoms",
+      "receptions": 49,
+      "rec_yards": 443,
+      "yards_per_reception": 9.0,
+      "rec_tds": 0
+    },
+    {
+      "season": 2008,
+      "rank": 2,
+      "player_name": "Greg Mathews",
+      "receptions": 35,
+      "rec_yards": 409,
+      "yards_per_reception": 11.7,
+      "rec_tds": 2
+    },
+    {
+      "season": 2009,
+      "rank": 1,
+      "player_name": "Roy Roundtree",
+      "receptions": 32,
+      "rec_yards": 434,
+      "yards_per_reception": 13.6,
+      "rec_tds": 3
+    },
+    {
+      "season": 2009,
+      "rank": 2,
+      "player_name": "Greg Mathews",
+      "receptions": 29,
+      "rec_yards": 352,
+      "yards_per_reception": 12.1,
+      "rec_tds": 1
+    },
+    {
+      "season": 2010,
+      "rank": 1,
+      "player_name": "Roy Roundtree",
+      "receptions": 72,
+      "rec_yards": 935,
+      "yards_per_reception": 13.0,
+      "rec_tds": 7
+    },
+    {
+      "season": 2010,
+      "rank": 2,
+      "player_name": "Darryl Stonum",
+      "receptions": 49,
+      "rec_yards": 633,
+      "yards_per_reception": 12.9,
+      "rec_tds": 4
+    },
+    {
+      "season": 2011,
+      "rank": 1,
+      "player_name": "Junior Hemingway",
+      "receptions": 34,
+      "rec_yards": 699,
+      "yards_per_reception": 20.6,
+      "rec_tds": 4
+    },
+    {
+      "season": 2011,
+      "rank": 2,
+      "player_name": "Jeremy Gallon",
+      "receptions": 31,
+      "rec_yards": 453,
+      "yards_per_reception": 14.6,
+      "rec_tds": 3
+    },
+    {
+      "season": 2012,
+      "rank": 1,
+      "player_name": "Jeremy Gallon",
+      "receptions": 49,
+      "rec_yards": 829,
+      "yards_per_reception": 16.9,
+      "rec_tds": 4
+    },
+    {
+      "season": 2012,
+      "rank": 2,
+      "player_name": "Roy Roundtree",
+      "receptions": 31,
+      "rec_yards": 580,
+      "yards_per_reception": 18.7,
+      "rec_tds": 3
+    },
+    {
+      "season": 2013,
+      "rank": 1,
+      "player_name": "Jeremy Gallon",
+      "receptions": 89,
+      "rec_yards": 1373,
+      "yards_per_reception": 15.4,
+      "rec_tds": 9
+    },
+    {
+      "season": 2013,
+      "rank": 2,
+      "player_name": "Devin Funchess",
+      "receptions": 49,
+      "rec_yards": 748,
+      "yards_per_reception": 15.3,
+      "rec_tds": 6
+    },
+    {
+      "season": 2014,
+      "rank": 1,
+      "player_name": "Devin Funchess",
+      "receptions": 62,
+      "rec_yards": 733,
+      "yards_per_reception": 11.8,
+      "rec_tds": 4
+    },
+    {
+      "season": 2014,
+      "rank": 2,
+      "player_name": "Amara Darboh",
+      "receptions": 36,
+      "rec_yards": 473,
+      "yards_per_reception": 13.1,
+      "rec_tds": 2
+    },
+    {
+      "season": 2015,
+      "rank": 1,
+      "player_name": "Jehu Chesson",
+      "receptions": 50,
+      "rec_yards": 764,
+      "yards_per_reception": 15.3,
+      "rec_tds": 9
+    },
+    {
+      "season": 2015,
+      "rank": 2,
+      "player_name": "Amara Darboh",
+      "receptions": 58,
+      "rec_yards": 727,
+      "yards_per_reception": 12.5,
+      "rec_tds": 5
+    },
+    {
+      "season": 2016,
+      "rank": 1,
+      "player_name": "Amara Darboh",
+      "receptions": 57,
+      "rec_yards": 862,
+      "yards_per_reception": 15.1,
+      "rec_tds": 7
+    },
+    {
+      "season": 2016,
+      "rank": 2,
+      "player_name": "Jake Butt",
+      "receptions": 46,
+      "rec_yards": 546,
+      "yards_per_reception": 11.9,
+      "rec_tds": 4
+    },
+    {
+      "season": 2017,
+      "rank": 1,
+      "player_name": "Grant Perry",
+      "receptions": 25,
+      "rec_yards": 307,
+      "yards_per_reception": 12.3,
+      "rec_tds": 1
+    },
+    {
+      "season": 2017,
+      "rank": 2,
+      "player_name": "Zach Gentry",
+      "receptions": 17,
+      "rec_yards": 303,
+      "yards_per_reception": 17.8,
+      "rec_tds": 2
+    },
+    {
+      "season": 2018,
+      "rank": 1,
+      "player_name": "Nico Collins",
+      "receptions": 38,
+      "rec_yards": 632,
+      "yards_per_reception": 16.6,
+      "rec_tds": 6
+    },
+    {
+      "season": 2018,
+      "rank": 2,
+      "player_name": "Donovan Peoples-Jones",
+      "receptions": 47,
+      "rec_yards": 612,
+      "yards_per_reception": 13.0,
+      "rec_tds": 8
+    },
+    {
+      "season": 2019,
+      "rank": 1,
+      "player_name": "Ronnie Bell",
+      "receptions": 48,
+      "rec_yards": 758,
+      "yards_per_reception": 15.8,
+      "rec_tds": 1
+    },
+    {
+      "season": 2019,
+      "rank": 2,
+      "player_name": "Nico Collins",
+      "receptions": 37,
+      "rec_yards": 729,
+      "yards_per_reception": 19.7,
+      "rec_tds": 7
+    },
+    {
+      "season": 2020,
+      "rank": 1,
+      "player_name": "Ronnie Bell",
+      "receptions": 26,
+      "rec_yards": 401,
+      "yards_per_reception": 15.4,
+      "rec_tds": 1
+    },
+    {
+      "season": 2020,
+      "rank": 2,
+      "player_name": "Cornelius Johnson",
+      "receptions": 16,
+      "rec_yards": 254,
+      "yards_per_reception": 15.9,
+      "rec_tds": 3
+    },
+    {
+      "season": 2021,
+      "rank": 1,
+      "player_name": "Cornelius Johnson",
+      "receptions": 39,
+      "rec_yards": 620,
+      "yards_per_reception": 15.9,
+      "rec_tds": 3
+    },
+    {
+      "season": 2021,
+      "rank": 2,
+      "player_name": "Erick All",
+      "receptions": 38,
+      "rec_yards": 437,
+      "yards_per_reception": 11.5,
+      "rec_tds": 2
+    },
+    {
+      "season": 2022,
+      "rank": 1,
+      "player_name": "Ronnie Bell",
+      "receptions": 62,
+      "rec_yards": 889,
+      "yards_per_reception": 14.3,
+      "rec_tds": 4
+    },
+    {
+      "season": 2022,
+      "rank": 2,
+      "player_name": "Cornelius Johnson",
+      "receptions": 32,
+      "rec_yards": 499,
+      "yards_per_reception": 15.6,
+      "rec_tds": 6
+    },
+    {
+      "season": 2023,
+      "rank": 1,
+      "player_name": "Roman Wilson",
+      "receptions": 48,
+      "rec_yards": 789,
+      "yards_per_reception": 16.4,
+      "rec_tds": 12
+    },
+    {
+      "season": 2023,
+      "rank": 2,
+      "player_name": "Colston Loveland",
+      "receptions": 45,
+      "rec_yards": 649,
+      "yards_per_reception": 14.4,
+      "rec_tds": 4
+    },
+    {
+      "season": 2024,
+      "rank": 1,
+      "player_name": "Colston Loveland",
+      "receptions": 56,
+      "rec_yards": 582,
+      "yards_per_reception": 10.4,
+      "rec_tds": 5
+    },
+    {
+      "season": 2024,
+      "rank": 2,
+      "player_name": "Tyler Morris",
+      "receptions": 23,
+      "rec_yards": 248,
+      "yards_per_reception": 10.8,
+      "rec_tds": 2
+    },
+    {
+      "season": 2025,
+      "rank": 1,
+      "player_name": "Andrew Marsh",
+      "receptions": 45,
+      "rec_yards": 651,
+      "yards_per_reception": 14.5,
+      "rec_tds": 4
+    },
+    {
+      "season": 2025,
+      "rank": 2,
+      "player_name": "Donaven McCulley",
+      "receptions": 39,
+      "rec_yards": 588,
+      "yards_per_reception": 15.1,
+      "rec_tds": 3
+    },
+    {
+      "season": 2026,
+      "rank": 1,
+      "player_name": "JJ Buchanan",
+      "receptions": 40,
+      "rec_yards": 646,
+      "yards_per_reception": 16.1,
+      "rec_tds": 5
+    },
+    {
+      "season": 2026,
+      "rank": 2,
+      "player_name": "Andrew Marsh",
+      "receptions": 51,
+      "rec_yards": 495,
+      "yards_per_reception": 9.7,
+      "rec_tds": 1
+    }
+  ]
+}

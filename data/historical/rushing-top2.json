@@ -1,0 +1,1056 @@
+{
+  "metadata": {
+    "source": "University of Michigan official football statistics archive (statsarchive.ath.umich.edu season totals, includes bowl games)",
+    "source_url": "https://statsarchive.ath.umich.edu/VS-Football/footstart.php",
+    "date_compiled": "2026-12-26",
+    "seasons_covered": "1969-2026",
+    "season_2026_status": "Complete. Michigan finished 6-6 and withdrew from bowl consideration on December 6, 2026, so no 2026 bowl game will be played.",
+    "notes": "Top 2 players each season ranked by net rushing yards. Ties broken by the order listed in the official table."
+  },
+  "seasons": [
+    {
+      "season": 1969,
+      "rank": 1,
+      "player_name": "Billy Taylor",
+      "carries": 141,
+      "rush_yards": 864,
+      "yards_per_carry": 6.1,
+      "rush_tds": 6
+    },
+    {
+      "season": 1969,
+      "rank": 2,
+      "player_name": "Glenn Doughty",
+      "carries": 150,
+      "rush_yards": 732,
+      "yards_per_carry": 4.9,
+      "rush_tds": 5
+    },
+    {
+      "season": 1970,
+      "rank": 1,
+      "player_name": "Billy Taylor",
+      "carries": 197,
+      "rush_yards": 911,
+      "yards_per_carry": 4.6,
+      "rush_tds": 10
+    },
+    {
+      "season": 1970,
+      "rank": 2,
+      "player_name": "Don Moorhead",
+      "carries": 97,
+      "rush_yards": 368,
+      "yards_per_carry": 3.8,
+      "rush_tds": 2
+    },
+    {
+      "season": 1971,
+      "rank": 1,
+      "player_name": "Billy Taylor",
+      "carries": 249,
+      "rush_yards": 1297,
+      "yards_per_carry": 5.2,
+      "rush_tds": 13
+    },
+    {
+      "season": 1971,
+      "rank": 2,
+      "player_name": "Ed Shuttlesworth",
+      "carries": 182,
+      "rush_yards": 875,
+      "yards_per_carry": 4.8,
+      "rush_tds": 6
+    },
+    {
+      "season": 1972,
+      "rank": 1,
+      "player_name": "Ed Shuttlesworth",
+      "carries": 157,
+      "rush_yards": 713,
+      "yards_per_carry": 4.5,
+      "rush_tds": 11
+    },
+    {
+      "season": 1972,
+      "rank": 2,
+      "player_name": "Chuck Heater",
+      "carries": 140,
+      "rush_yards": 669,
+      "yards_per_carry": 4.8,
+      "rush_tds": 4
+    },
+    {
+      "season": 1973,
+      "rank": 1,
+      "player_name": "Ed Shuttlesworth",
+      "carries": 193,
+      "rush_yards": 745,
+      "yards_per_carry": 3.9,
+      "rush_tds": 9
+    },
+    {
+      "season": 1973,
+      "rank": 2,
+      "player_name": "Chuck Heater",
+      "carries": 114,
+      "rush_yards": 666,
+      "yards_per_carry": 5.8,
+      "rush_tds": 6
+    },
+    {
+      "season": 1974,
+      "rank": 1,
+      "player_name": "Gordon Bell",
+      "carries": 174,
+      "rush_yards": 1048,
+      "yards_per_carry": 6.0,
+      "rush_tds": 11
+    },
+    {
+      "season": 1974,
+      "rank": 2,
+      "player_name": "Rob Lytle",
+      "carries": 140,
+      "rush_yards": 802,
+      "yards_per_carry": 5.7,
+      "rush_tds": 2
+    },
+    {
+      "season": 1975,
+      "rank": 1,
+      "player_name": "Gordon Bell",
+      "carries": 273,
+      "rush_yards": 1390,
+      "yards_per_carry": 5.1,
+      "rush_tds": 13
+    },
+    {
+      "season": 1975,
+      "rank": 2,
+      "player_name": "Rob Lytle",
+      "carries": 193,
+      "rush_yards": 1030,
+      "yards_per_carry": 5.3,
+      "rush_tds": 10
+    },
+    {
+      "season": 1976,
+      "rank": 1,
+      "player_name": "Rob Lytle",
+      "carries": 221,
+      "rush_yards": 1469,
+      "yards_per_carry": 6.6,
+      "rush_tds": 14
+    },
+    {
+      "season": 1976,
+      "rank": 2,
+      "player_name": "Harlan Huckleby",
+      "carries": 155,
+      "rush_yards": 912,
+      "yards_per_carry": 5.9,
+      "rush_tds": 11
+    },
+    {
+      "season": 1977,
+      "rank": 1,
+      "player_name": "Russell Davis",
+      "carries": 225,
+      "rush_yards": 1092,
+      "yards_per_carry": 4.9,
+      "rush_tds": 8
+    },
+    {
+      "season": 1977,
+      "rank": 2,
+      "player_name": "Harlan Huckleby",
+      "carries": 160,
+      "rush_yards": 743,
+      "yards_per_carry": 4.6,
+      "rush_tds": 6
+    },
+    {
+      "season": 1978,
+      "rank": 1,
+      "player_name": "Harlan Huckleby",
+      "carries": 154,
+      "rush_yards": 741,
+      "yards_per_carry": 4.8,
+      "rush_tds": 5
+    },
+    {
+      "season": 1978,
+      "rank": 2,
+      "player_name": "Russell Davis",
+      "carries": 153,
+      "rush_yards": 683,
+      "yards_per_carry": 4.5,
+      "rush_tds": 3
+    },
+    {
+      "season": 1979,
+      "rank": 1,
+      "player_name": "Butch Woolfolk",
+      "carries": 191,
+      "rush_yards": 990,
+      "yards_per_carry": 5.2,
+      "rush_tds": 13
+    },
+    {
+      "season": 1979,
+      "rank": 2,
+      "player_name": "Stanley Edwards",
+      "carries": 136,
+      "rush_yards": 633,
+      "yards_per_carry": 4.7,
+      "rush_tds": 4
+    },
+    {
+      "season": 1980,
+      "rank": 1,
+      "player_name": "Butch Woolfolk",
+      "carries": 196,
+      "rush_yards": 1042,
+      "yards_per_carry": 5.3,
+      "rush_tds": 8
+    },
+    {
+      "season": 1980,
+      "rank": 2,
+      "player_name": "Stanley Edwards",
+      "carries": 192,
+      "rush_yards": 901,
+      "yards_per_carry": 4.7,
+      "rush_tds": 8
+    },
+    {
+      "season": 1981,
+      "rank": 1,
+      "player_name": "Butch Woolfolk",
+      "carries": 253,
+      "rush_yards": 1459,
+      "yards_per_carry": 5.8,
+      "rush_tds": 6
+    },
+    {
+      "season": 1981,
+      "rank": 2,
+      "player_name": "Steve Smith",
+      "carries": 134,
+      "rush_yards": 674,
+      "yards_per_carry": 5.0,
+      "rush_tds": 12
+    },
+    {
+      "season": 1982,
+      "rank": 1,
+      "player_name": "Lawrence Ricks",
+      "carries": 266,
+      "rush_yards": 1388,
+      "yards_per_carry": 5.2,
+      "rush_tds": 8
+    },
+    {
+      "season": 1982,
+      "rank": 2,
+      "player_name": "Steve Smith",
+      "carries": 83,
+      "rush_yards": 387,
+      "yards_per_carry": 4.7,
+      "rush_tds": 9
+    },
+    {
+      "season": 1983,
+      "rank": 1,
+      "player_name": "Rick Rogers",
+      "carries": 209,
+      "rush_yards": 1002,
+      "yards_per_carry": 4.8,
+      "rush_tds": 9
+    },
+    {
+      "season": 1983,
+      "rank": 2,
+      "player_name": "Steve Smith",
+      "carries": 103,
+      "rush_yards": 667,
+      "yards_per_carry": 6.5,
+      "rush_tds": 10
+    },
+    {
+      "season": 1984,
+      "rank": 1,
+      "player_name": "Jamie Morris",
+      "carries": 118,
+      "rush_yards": 573,
+      "yards_per_carry": 4.9,
+      "rush_tds": 2
+    },
+    {
+      "season": 1984,
+      "rank": 2,
+      "player_name": "Rick Rogers",
+      "carries": 139,
+      "rush_yards": 527,
+      "yards_per_carry": 3.8,
+      "rush_tds": 2
+    },
+    {
+      "season": 1985,
+      "rank": 1,
+      "player_name": "Jamie Morris",
+      "carries": 197,
+      "rush_yards": 1030,
+      "yards_per_carry": 5.2,
+      "rush_tds": 3
+    },
+    {
+      "season": 1985,
+      "rank": 2,
+      "player_name": "Gerald White",
+      "carries": 133,
+      "rush_yards": 564,
+      "yards_per_carry": 4.2,
+      "rush_tds": 7
+    },
+    {
+      "season": 1986,
+      "rank": 1,
+      "player_name": "Jamie Morris",
+      "carries": 209,
+      "rush_yards": 1086,
+      "yards_per_carry": 5.2,
+      "rush_tds": 6
+    },
+    {
+      "season": 1986,
+      "rank": 2,
+      "player_name": "Bob Perryman",
+      "carries": 117,
+      "rush_yards": 543,
+      "yards_per_carry": 4.6,
+      "rush_tds": 8
+    },
+    {
+      "season": 1987,
+      "rank": 1,
+      "player_name": "Jamie Morris",
+      "carries": 282,
+      "rush_yards": 1703,
+      "yards_per_carry": 6.0,
+      "rush_tds": 14
+    },
+    {
+      "season": 1987,
+      "rank": 2,
+      "player_name": "Jarrod Bunch",
+      "carries": 105,
+      "rush_yards": 402,
+      "yards_per_carry": 3.8,
+      "rush_tds": 1
+    },
+    {
+      "season": 1988,
+      "rank": 1,
+      "player_name": "Tony Boles",
+      "carries": 262,
+      "rush_yards": 1408,
+      "yards_per_carry": 5.4,
+      "rush_tds": 9
+    },
+    {
+      "season": 1988,
+      "rank": 2,
+      "player_name": "Leroy Hoard",
+      "carries": 130,
+      "rush_yards": 752,
+      "yards_per_carry": 5.8,
+      "rush_tds": 11
+    },
+    {
+      "season": 1989,
+      "rank": 1,
+      "player_name": "Tony Boles",
+      "carries": 131,
+      "rush_yards": 839,
+      "yards_per_carry": 6.4,
+      "rush_tds": 9
+    },
+    {
+      "season": 1989,
+      "rank": 2,
+      "player_name": "Leroy Hoard",
+      "carries": 162,
+      "rush_yards": 832,
+      "yards_per_carry": 5.1,
+      "rush_tds": 6
+    },
+    {
+      "season": 1990,
+      "rank": 1,
+      "player_name": "Jon Vaughn",
+      "carries": 216,
+      "rush_yards": 1364,
+      "yards_per_carry": 6.3,
+      "rush_tds": 9
+    },
+    {
+      "season": 1990,
+      "rank": 2,
+      "player_name": "Ricky Powers",
+      "carries": 144,
+      "rush_yards": 748,
+      "yards_per_carry": 5.2,
+      "rush_tds": 4
+    },
+    {
+      "season": 1991,
+      "rank": 1,
+      "player_name": "Ricky Powers",
+      "carries": 240,
+      "rush_yards": 1197,
+      "yards_per_carry": 5.0,
+      "rush_tds": 9
+    },
+    {
+      "season": 1991,
+      "rank": 2,
+      "player_name": "Jesse Johnson",
+      "carries": 107,
+      "rush_yards": 634,
+      "yards_per_carry": 5.9,
+      "rush_tds": 6
+    },
+    {
+      "season": 1992,
+      "rank": 1,
+      "player_name": "Tyrone Wheatley",
+      "carries": 185,
+      "rush_yards": 1357,
+      "yards_per_carry": 7.3,
+      "rush_tds": 13
+    },
+    {
+      "season": 1992,
+      "rank": 2,
+      "player_name": "Jesse Johnson",
+      "carries": 155,
+      "rush_yards": 792,
+      "yards_per_carry": 5.1,
+      "rush_tds": 4
+    },
+    {
+      "season": 1993,
+      "rank": 1,
+      "player_name": "Tyrone Wheatley",
+      "carries": 207,
+      "rush_yards": 1129,
+      "yards_per_carry": 5.5,
+      "rush_tds": 13
+    },
+    {
+      "season": 1993,
+      "rank": 2,
+      "player_name": "Ed Davis",
+      "carries": 93,
+      "rush_yards": 441,
+      "yards_per_carry": 4.7,
+      "rush_tds": 2
+    },
+    {
+      "season": 1994,
+      "rank": 1,
+      "player_name": "Tyrone Wheatley",
+      "carries": 210,
+      "rush_yards": 1144,
+      "yards_per_carry": 5.4,
+      "rush_tds": 12
+    },
+    {
+      "season": 1994,
+      "rank": 2,
+      "player_name": "Tshimanga Biakabutuka",
+      "carries": 126,
+      "rush_yards": 783,
+      "yards_per_carry": 6.2,
+      "rush_tds": 7
+    },
+    {
+      "season": 1995,
+      "rank": 1,
+      "player_name": "Tshimanga Biakabutuka",
+      "carries": 303,
+      "rush_yards": 1818,
+      "yards_per_carry": 6.0,
+      "rush_tds": 12
+    },
+    {
+      "season": 1995,
+      "rank": 2,
+      "player_name": "Clarence Williams",
+      "carries": 60,
+      "rush_yards": 227,
+      "yards_per_carry": 3.8,
+      "rush_tds": 2
+    },
+    {
+      "season": 1996,
+      "rank": 1,
+      "player_name": "Clarence Williams",
+      "carries": 202,
+      "rush_yards": 837,
+      "yards_per_carry": 4.1,
+      "rush_tds": 2
+    },
+    {
+      "season": 1996,
+      "rank": 2,
+      "player_name": "Chris Howard",
+      "carries": 160,
+      "rush_yards": 725,
+      "yards_per_carry": 4.5,
+      "rush_tds": 10
+    },
+    {
+      "season": 1997,
+      "rank": 1,
+      "player_name": "Chris Howard",
+      "carries": 199,
+      "rush_yards": 938,
+      "yards_per_carry": 4.7,
+      "rush_tds": 7
+    },
+    {
+      "season": 1997,
+      "rank": 2,
+      "player_name": "Anthony Thomas",
+      "carries": 137,
+      "rush_yards": 549,
+      "yards_per_carry": 4.0,
+      "rush_tds": 5
+    },
+    {
+      "season": 1998,
+      "rank": 1,
+      "player_name": "Anthony Thomas",
+      "carries": 167,
+      "rush_yards": 893,
+      "yards_per_carry": 5.3,
+      "rush_tds": 15
+    },
+    {
+      "season": 1998,
+      "rank": 2,
+      "player_name": "Clarence Williams",
+      "carries": 146,
+      "rush_yards": 646,
+      "yards_per_carry": 4.4,
+      "rush_tds": 0
+    },
+    {
+      "season": 1999,
+      "rank": 1,
+      "player_name": "Anthony Thomas",
+      "carries": 301,
+      "rush_yards": 1297,
+      "yards_per_carry": 4.3,
+      "rush_tds": 17
+    },
+    {
+      "season": 1999,
+      "rank": 2,
+      "player_name": "David Terrell",
+      "carries": 5,
+      "rush_yards": 89,
+      "yards_per_carry": 17.8,
+      "rush_tds": 1
+    },
+    {
+      "season": 2000,
+      "rank": 1,
+      "player_name": "Anthony Thomas",
+      "carries": 319,
+      "rush_yards": 1733,
+      "yards_per_carry": 5.4,
+      "rush_tds": 18
+    },
+    {
+      "season": 2000,
+      "rank": 2,
+      "player_name": "Chris Perry",
+      "carries": 77,
+      "rush_yards": 417,
+      "yards_per_carry": 5.4,
+      "rush_tds": 5
+    },
+    {
+      "season": 2001,
+      "rank": 1,
+      "player_name": "B.J. Askew",
+      "carries": 199,
+      "rush_yards": 902,
+      "yards_per_carry": 4.5,
+      "rush_tds": 10
+    },
+    {
+      "season": 2001,
+      "rank": 2,
+      "player_name": "Chris Perry",
+      "carries": 129,
+      "rush_yards": 495,
+      "yards_per_carry": 3.8,
+      "rush_tds": 2
+    },
+    {
+      "season": 2002,
+      "rank": 1,
+      "player_name": "Chris Perry",
+      "carries": 267,
+      "rush_yards": 1110,
+      "yards_per_carry": 4.2,
+      "rush_tds": 14
+    },
+    {
+      "season": 2002,
+      "rank": 2,
+      "player_name": "B.J. Askew",
+      "carries": 110,
+      "rush_yards": 568,
+      "yards_per_carry": 5.2,
+      "rush_tds": 6
+    },
+    {
+      "season": 2003,
+      "rank": 1,
+      "player_name": "Chris Perry",
+      "carries": 338,
+      "rush_yards": 1674,
+      "yards_per_carry": 5.0,
+      "rush_tds": 18
+    },
+    {
+      "season": 2003,
+      "rank": 2,
+      "player_name": "Dave Underwood",
+      "carries": 52,
+      "rush_yards": 270,
+      "yards_per_carry": 5.2,
+      "rush_tds": 2
+    },
+    {
+      "season": 2004,
+      "rank": 1,
+      "player_name": "Michael Hart",
+      "carries": 282,
+      "rush_yards": 1455,
+      "yards_per_carry": 5.2,
+      "rush_tds": 9
+    },
+    {
+      "season": 2004,
+      "rank": 2,
+      "player_name": "Max Martin",
+      "carries": 32,
+      "rush_yards": 132,
+      "yards_per_carry": 4.1,
+      "rush_tds": 1
+    },
+    {
+      "season": 2005,
+      "rank": 1,
+      "player_name": "Michael Hart",
+      "carries": 150,
+      "rush_yards": 662,
+      "yards_per_carry": 4.4,
+      "rush_tds": 4
+    },
+    {
+      "season": 2005,
+      "rank": 2,
+      "player_name": "Kevin Grady",
+      "carries": 121,
+      "rush_yards": 483,
+      "yards_per_carry": 4.0,
+      "rush_tds": 5
+    },
+    {
+      "season": 2006,
+      "rank": 1,
+      "player_name": "Michael Hart",
+      "carries": 318,
+      "rush_yards": 1562,
+      "yards_per_carry": 4.9,
+      "rush_tds": 14
+    },
+    {
+      "season": 2006,
+      "rank": 2,
+      "player_name": "Brandon Minor",
+      "carries": 42,
+      "rush_yards": 238,
+      "yards_per_carry": 5.7,
+      "rush_tds": 2
+    },
+    {
+      "season": 2007,
+      "rank": 1,
+      "player_name": "Michael Hart",
+      "carries": 265,
+      "rush_yards": 1361,
+      "yards_per_carry": 5.1,
+      "rush_tds": 14
+    },
+    {
+      "season": 2007,
+      "rank": 2,
+      "player_name": "Brandon Minor",
+      "carries": 90,
+      "rush_yards": 385,
+      "yards_per_carry": 4.3,
+      "rush_tds": 1
+    },
+    {
+      "season": 2008,
+      "rank": 1,
+      "player_name": "Brandon Minor",
+      "carries": 103,
+      "rush_yards": 533,
+      "yards_per_carry": 5.2,
+      "rush_tds": 9
+    },
+    {
+      "season": 2008,
+      "rank": 2,
+      "player_name": "Sam McGuffie",
+      "carries": 118,
+      "rush_yards": 486,
+      "yards_per_carry": 4.1,
+      "rush_tds": 3
+    },
+    {
+      "season": 2009,
+      "rank": 1,
+      "player_name": "Brandon Minor",
+      "carries": 96,
+      "rush_yards": 502,
+      "yards_per_carry": 5.2,
+      "rush_tds": 8
+    },
+    {
+      "season": 2009,
+      "rank": 2,
+      "player_name": "Carlos Brown",
+      "carries": 81,
+      "rush_yards": 480,
+      "yards_per_carry": 5.9,
+      "rush_tds": 4
+    },
+    {
+      "season": 2010,
+      "rank": 1,
+      "player_name": "Denard Robinson",
+      "carries": 256,
+      "rush_yards": 1702,
+      "yards_per_carry": 6.6,
+      "rush_tds": 14
+    },
+    {
+      "season": 2010,
+      "rank": 2,
+      "player_name": "Vincent Smith",
+      "carries": 136,
+      "rush_yards": 601,
+      "yards_per_carry": 4.4,
+      "rush_tds": 5
+    },
+    {
+      "season": 2011,
+      "rank": 1,
+      "player_name": "Denard Robinson",
+      "carries": 221,
+      "rush_yards": 1176,
+      "yards_per_carry": 5.3,
+      "rush_tds": 16
+    },
+    {
+      "season": 2011,
+      "rank": 2,
+      "player_name": "Fitzgerald Toussaint",
+      "carries": 187,
+      "rush_yards": 1041,
+      "yards_per_carry": 5.6,
+      "rush_tds": 9
+    },
+    {
+      "season": 2012,
+      "rank": 1,
+      "player_name": "Denard Robinson",
+      "carries": 177,
+      "rush_yards": 1266,
+      "yards_per_carry": 7.2,
+      "rush_tds": 7
+    },
+    {
+      "season": 2012,
+      "rank": 2,
+      "player_name": "Fitzgerald Toussaint",
+      "carries": 130,
+      "rush_yards": 514,
+      "yards_per_carry": 4.0,
+      "rush_tds": 5
+    },
+    {
+      "season": 2013,
+      "rank": 1,
+      "player_name": "Fitzgerald Toussaint",
+      "carries": 185,
+      "rush_yards": 648,
+      "yards_per_carry": 3.5,
+      "rush_tds": 13
+    },
+    {
+      "season": 2013,
+      "rank": 2,
+      "player_name": "Devin Gardner",
+      "carries": 165,
+      "rush_yards": 483,
+      "yards_per_carry": 2.9,
+      "rush_tds": 11
+    },
+    {
+      "season": 2014,
+      "rank": 1,
+      "player_name": "De Veon Smith",
+      "carries": 108,
+      "rush_yards": 519,
+      "yards_per_carry": 4.8,
+      "rush_tds": 6
+    },
+    {
+      "season": 2014,
+      "rank": 2,
+      "player_name": "Derrick Green",
+      "carries": 82,
+      "rush_yards": 471,
+      "yards_per_carry": 5.7,
+      "rush_tds": 3
+    },
+    {
+      "season": 2015,
+      "rank": 1,
+      "player_name": "De Veon Smith",
+      "carries": 180,
+      "rush_yards": 753,
+      "yards_per_carry": 4.2,
+      "rush_tds": 6
+    },
+    {
+      "season": 2015,
+      "rank": 2,
+      "player_name": "Drake Johnson",
+      "carries": 54,
+      "rush_yards": 271,
+      "yards_per_carry": 5.0,
+      "rush_tds": 4
+    },
+    {
+      "season": 2016,
+      "rank": 1,
+      "player_name": "De Veon Smith",
+      "carries": 181,
+      "rush_yards": 846,
+      "yards_per_carry": 4.7,
+      "rush_tds": 10
+    },
+    {
+      "season": 2016,
+      "rank": 2,
+      "player_name": "Chris Evans",
+      "carries": 88,
+      "rush_yards": 614,
+      "yards_per_carry": 7.0,
+      "rush_tds": 4
+    },
+    {
+      "season": 2017,
+      "rank": 1,
+      "player_name": "Karan Higdon",
+      "carries": 164,
+      "rush_yards": 994,
+      "yards_per_carry": 6.1,
+      "rush_tds": 11
+    },
+    {
+      "season": 2017,
+      "rank": 2,
+      "player_name": "Chris Evans",
+      "carries": 135,
+      "rush_yards": 685,
+      "yards_per_carry": 5.1,
+      "rush_tds": 6
+    },
+    {
+      "season": 2018,
+      "rank": 1,
+      "player_name": "Karan Higdon",
+      "carries": 224,
+      "rush_yards": 1178,
+      "yards_per_carry": 5.3,
+      "rush_tds": 10
+    },
+    {
+      "season": 2018,
+      "rank": 2,
+      "player_name": "Chris Evans",
+      "carries": 81,
+      "rush_yards": 423,
+      "yards_per_carry": 5.2,
+      "rush_tds": 4
+    },
+    {
+      "season": 2019,
+      "rank": 1,
+      "player_name": "Zach Charbonnet",
+      "carries": 149,
+      "rush_yards": 726,
+      "yards_per_carry": 4.9,
+      "rush_tds": 11
+    },
+    {
+      "season": 2019,
+      "rank": 2,
+      "player_name": "Hassan Haskins",
+      "carries": 121,
+      "rush_yards": 622,
+      "yards_per_carry": 5.1,
+      "rush_tds": 4
+    },
+    {
+      "season": 2020,
+      "rank": 1,
+      "player_name": "Hassan Haskins",
+      "carries": 61,
+      "rush_yards": 375,
+      "yards_per_carry": 6.1,
+      "rush_tds": 6
+    },
+    {
+      "season": 2020,
+      "rank": 2,
+      "player_name": "Zach Charbonnet",
+      "carries": 19,
+      "rush_yards": 124,
+      "yards_per_carry": 6.5,
+      "rush_tds": 1
+    },
+    {
+      "season": 2021,
+      "rank": 1,
+      "player_name": "Hassan Haskins",
+      "carries": 270,
+      "rush_yards": 1327,
+      "yards_per_carry": 4.9,
+      "rush_tds": 20
+    },
+    {
+      "season": 2021,
+      "rank": 2,
+      "player_name": "Blake Corum",
+      "carries": 143,
+      "rush_yards": 952,
+      "yards_per_carry": 6.7,
+      "rush_tds": 11
+    },
+    {
+      "season": 2022,
+      "rank": 1,
+      "player_name": "Blake Corum",
+      "carries": 247,
+      "rush_yards": 1463,
+      "yards_per_carry": 5.9,
+      "rush_tds": 18
+    },
+    {
+      "season": 2022,
+      "rank": 2,
+      "player_name": "Donovan Edwards",
+      "carries": 140,
+      "rush_yards": 991,
+      "yards_per_carry": 7.1,
+      "rush_tds": 7
+    },
+    {
+      "season": 2023,
+      "rank": 1,
+      "player_name": "Blake Corum",
+      "carries": 258,
+      "rush_yards": 1245,
+      "yards_per_carry": 4.8,
+      "rush_tds": 27
+    },
+    {
+      "season": 2023,
+      "rank": 2,
+      "player_name": "Donovan Edwards",
+      "carries": 119,
+      "rush_yards": 497,
+      "yards_per_carry": 4.2,
+      "rush_tds": 5
+    },
+    {
+      "season": 2024,
+      "rank": 1,
+      "player_name": "Kalel Mullings",
+      "carries": 185,
+      "rush_yards": 948,
+      "yards_per_carry": 5.1,
+      "rush_tds": 12
+    },
+    {
+      "season": 2024,
+      "rank": 2,
+      "player_name": "Donovan Edwards",
+      "carries": 128,
+      "rush_yards": 589,
+      "yards_per_carry": 4.6,
+      "rush_tds": 4
+    },
+    {
+      "season": 2025,
+      "rank": 1,
+      "player_name": "Jordan Marshall",
+      "carries": 150,
+      "rush_yards": 932,
+      "yards_per_carry": 6.2,
+      "rush_tds": 10
+    },
+    {
+      "season": 2025,
+      "rank": 2,
+      "player_name": "Justice Haynes",
+      "carries": 121,
+      "rush_yards": 857,
+      "yards_per_carry": 7.1,
+      "rush_tds": 10
+    },
+    {
+      "season": 2026,
+      "rank": 1,
+      "player_name": "Savion Hiter",
+      "carries": 152,
+      "rush_yards": 594,
+      "yards_per_carry": 3.9,
+      "rush_tds": 4
+    },
+    {
+      "season": 2026,
+      "rank": 2,
+      "player_name": "Jordan Marshall",
+      "carries": 93,
+      "rush_yards": 346,
+      "yards_per_carry": 3.7,
+      "rush_tds": 5
+    }
+  ]
+}

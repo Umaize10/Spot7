@@ -24,43 +24,42 @@
   <main>
     <h2>Rushing & Receiving</h2>
     <h3>Top 2 Rushers Each Season (1969–Present)</h3>
-    <table>
-      <thead>
-        <tr>
-          <th>Season</th>
-          <th>Rank</th>
-          <th>Player Name</th>
-          <th>Carries</th>
-          <th>Rush Yards</th>
-          <th>Yards/Carry</th>
-          <th>Rush TDs</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="7">Data will be added in a later phase.</td></tr>
-      </tbody>
-    </table>
+    <div id="rushing-table"></div>
     <h3>Top 2 Receivers Each Season (1969–Present)</h3>
-    <table>
-      <thead>
-        <tr>
-          <th>Season</th>
-          <th>Rank</th>
-          <th>Player Name</th>
-          <th>Receptions</th>
-          <th>Rec Yards</th>
-          <th>Yards/Reception</th>
-          <th>Rec TDs</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="7">Data will be added in a later phase.</td></tr>
-      </tbody>
-    </table>
+    <div id="receiving-table"></div>
+    <p class="footnote">Stats are from the official University of Michigan statistics archive, 1969–2026, and include bowl games. Rushers are ranked by net rushing yards and receivers by receiving yards.</p>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
     <div>Spot 7 · Michigan Football Fan Site</div>
   </footer>
+  <script src="js/data-loader.js"></script>
+  <script>
+    const dash = "—";
+    const v = x => (x === null || x === undefined || x === "") ? dash : x;
+    const esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const pct = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1) + "%";
+    const avg = x => (x === null || x === undefined) ? dash : Number(x).toFixed(1);
+    const frac = (a, b) => (a === null || a === undefined) && (b === null || b === undefined) ? dash : `${v(a)}/${v(b)}`;
+    function fill(id, path, cols, row) {
+      loadJSON(path).then(data => {
+        const container = document.getElementById(id);
+        if (!data || !data.seasons) {
+          showError(id, "Data could not be loaded.");
+          return;
+        }
+        let html = `<table><thead><tr>${cols}</tr></thead><tbody>`;
+        data.seasons.forEach(s => { html += row(s); });
+        html += "</tbody></table>";
+        container.innerHTML = html;
+      });
+    }
+    fill("rushing-table", "data/historical/rushing-top2.json",
+      `<th>Season</th><th class="number">Rank</th><th>Player Name</th><th class="number">Carries</th><th class="number">Rush Yards</th><th class="number">Yards/Carry</th><th class="number">Rush TDs</th>`,
+      s => `<tr><td>${esc(s.season)}</td><td class="number">${esc(s.rank)}</td><td>${esc(v(s.player_name))}</td><td class="number">${esc(v(s.carries))}</td><td class="number">${esc(v(s.rush_yards))}</td><td class="number">${avg(s.yards_per_carry)}</td><td class="number">${esc(v(s.rush_tds))}</td></tr>`);
+    fill("receiving-table", "data/historical/receiving-top2.json",
+      `<th>Season</th><th class="number">Rank</th><th>Player Name</th><th class="number">Receptions</th><th class="number">Rec Yards</th><th class="number">Yards/Reception</th><th class="number">Rec TDs</th>`,
+      s => `<tr><td>${esc(s.season)}</td><td class="number">${esc(s.rank)}</td><td>${esc(v(s.player_name))}</td><td class="number">${esc(v(s.receptions))}</td><td class="number">${esc(v(s.rec_yards))}</td><td class="number">${avg(s.yards_per_reception)}</td><td class="number">${esc(v(s.rec_tds))}</td></tr>`);
+  </script>
 </body>
 </html>
