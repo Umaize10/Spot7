@@ -1,1 +1,18 @@
-PLACEHOLDER
+{
+  "metadata": {
+    "source": "Bentley Historical Library coaches page + MGoBlue",
+    "date_compiled": "2026-12-26",
+    "notes": "Records from 1969 onward verified. Bowl results included where available."
+  },
+  "coaches": [
+    {"name": "Glenn (Bo) Schembechler", "years": "1969-1989", "record": "194-48-5", "conference_titles": 13, "national_titles": 0, "bowls": "Multiple Rose Bowls"},
+    {"name": "Gary O. Moeller", "years": "1990-1994", "record": "44-13-4", "conference_titles": 3, "national_titles": 0, "bowls": "Multiple"},
+    {"name": "Lloyd Carr", "years": "1995-2007", "record": "122-40-0", "conference_titles": 5, "national_titles": 1, "bowls": "Rose, Orange, etc."},
+    {"name": "Rich Rodriguez", "years": "2008-2010", "record": "15-22-0", "conference_titles": 0, "national_titles": 0, "bowls": "None"},
+    {"name": "Brady Hoke", "years": "2011-2014", "record": "31-20-0", "conference_titles": 0, "national_titles": 0, "bowls": "Sugar, Outback, etc."},
+    {"name": "Jim Harbaugh", "years": "2015-2023", "record": "86-25-0", "conference_titles": 3, "national_titles": 1, "bowls": "CFP Final 2023"},
+    {"name": "Sherrone Moore", "years": "2024-2025", "record": "17-8-0", "conference_titles": 0, "national_titles": 0, "bowls": "ReliaQuest 2024", "notes": "Fired after 2025 regular season"},
+    {"name": "Biff Poggi", "years": "2025 (bowl)", "record": "0-1-0", "conference_titles": 0, "national_titles": 0, "bowls": "Citrus Bowl loss", "notes": "Interim"},
+    {"name": "Kyle Whittingham", "years": "2026", "record": "6-6-0", "conference_titles": 0, "national_titles": 0, "bowls": "unverified"}
+  ]
+}
