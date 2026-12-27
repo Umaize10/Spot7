@@ -1,0 +1,28 @@
+{
+  "status": "schema-placeholder",
+  "note": "Schema/example structure only. Values are empty or placeholders. Real verified 2026 season-to-date stats and results will be populated by Grok Bot after Phase 5 layout approval. Do not invent statistics.",
+  "team": {
+    "points_for": null,
+    "points_for_avg": null,
+    "points_against": null,
+    "points_against_avg": null,
+    "total_yards": null,
+    "total_yards_avg": null,
+    "passing_yards": null,
+    "passing_yards_avg": null,
+    "rushing_yards": null,
+    "rushing_yards_avg": null,
+    "time_of_possession": "",
+    "time_of_possession_avg": "",
+    "penalties": null,
+    "penalty_yards": null,
+    "penalties_avg": null,
+    "penalty_yards_avg": null
+  },
+  "passing": [],
+  "rushing": [],
+  "receiving": [],
+  "defense": [],
+  "kicking": [],
+  "results": []
+}

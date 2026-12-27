@@ -18,30 +18,225 @@
       <li><a href="quarterbacks.html">Quarterbacks</a></li>
       <li><a href="rushing-receiving.html">Rushing & Receiving</a></li>
       <li><a href="kickers.html">Kickers</a></li>
-      <li><a href="coaches-records.html">Coaches & Records</a></li>
+      <li><a href="coaches.html">Coaches</a></li>
+      <li><a href="records.html">Records</a></li>
     </ul>
   </nav>
   <main>
     <h2>This Season</h2>
-    <h3>Last Game</h3>
-    <table>
-      <thead><tr><th>Category</th><th>Michigan</th><th>Opponent</th></tr></thead>
-      <tbody><tr><td colspan="3">Data will be added in a later phase.</td></tr></tbody>
-    </table>
-    <h3>Season-to-Date Stats</h3>
-    <table>
-      <thead><tr><th>Stat</th><th>Value</th></tr></thead>
-      <tbody><tr><td colspan="2">Data will be added in a later phase.</td></tr></tbody>
-    </table>
-    <h3>Big Ten Standings</h3>
-    <table>
-      <thead><tr><th>Team</th><th>Conference</th><th>Overall</th></tr></thead>
-      <tbody><tr><td colspan="3">Data will be added in a later phase.</td></tr></tbody>
-    </table>
+
+    <section id="last-game">
+      <h3>Last Game</h3>
+      <div id="last-game-summary"></div>
+      <div id="last-game-team-stats"></div>
+      <h4>Passing</h4>
+      <div id="last-game-passing"></div>
+      <h4>Rushing</h4>
+      <div id="last-game-rushing"></div>
+      <h4>Receiving</h4>
+      <div id="last-game-receiving"></div>
+      <h4>Defense (Tackles, Sacks, Interceptions)</h4>
+      <div id="last-game-defense"></div>
+      <h4>Kicking</h4>
+      <div id="last-game-kicking"></div>
+    </section>
+
+    <section id="season-to-date">
+      <h3>Season-to-Date Statistics</h3>
+      <div id="season-team-stats"></div>
+      <h4>Passing</h4>
+      <div id="season-passing"></div>
+      <h4>Rushing</h4>
+      <div id="season-rushing"></div>
+      <h4>Receiving</h4>
+      <div id="season-receiving"></div>
+      <h4>Defense (Tackles, Sacks, Interceptions)</h4>
+      <div id="season-defense"></div>
+      <h4>Kicking</h4>
+      <div id="season-kicking"></div>
+      <h4>Season Results</h4>
+      <div id="season-results"></div>
+    </section>
+
+    <section id="standings">
+      <h3>Big Ten Standings</h3>
+      <div id="big-ten-standings"></div>
+    </section>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
     <div>Spot 7 · Michigan Football Fan Site</div>
   </footer>
+  <script src="js/data-loader.js"></script>
+  <script>
+    const dash = "—";
+    const v = x => (x === null || x === undefined || x === "") ? dash : x;
+    const esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const num = x => (x === null || x === undefined) ? dash : Number(x).toLocaleString("en-US");
+    function isPlaceholder(data) {
+      return !data || data.status === "schema-placeholder" || data.status === "placeholder";
+    }
+    function placeholderMsg(containerId, msg) {
+      const el = document.getElementById(containerId);
+      if (el) el.innerHTML = `<p class="footnote">${msg || "Stats will be added soon."}</p>`;
+    }
+    function simpleTable(id, headers, rows) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (!rows || rows.length === 0) {
+        el.innerHTML = `<p class="footnote">Stats will be added soon.</p>`;
+        return;
+      }
+      let html = `<table><thead><tr>` + headers.map(h => `<th${h.num ? ' class="number"' : ''}>${esc(h.label)}</th>`).join("") + `</tr></thead><tbody>`;
+      rows.forEach(r => {
+        html += `<tr>` + headers.map(h => {
+          const val = h.fmt ? h.fmt(r) : v(r[h.key]);
+          return `<td${h.num ? ' class="number"' : ''}>${esc(val)}</td>`;
+        }).join("") + `</tr>`;
+      });
+      el.innerHTML = html + `</tbody></table>`;
+    }
+
+    // Last Game
+    loadJSON("data/season/last-game.json").then(d => {
+      if (isPlaceholder(d) || !d.game) {
+        placeholderMsg("last-game-summary", "Last Game stats will be added soon.");
+        ["last-game-team-stats", "last-game-passing", "last-game-rushing", "last-game-receiving", "last-game-defense", "last-game-kicking"].forEach(id => placeholderMsg(id));
+        return;
+      }
+      const g = d.game;
+      document.getElementById("last-game-summary").innerHTML = `
+        <p><strong>${esc(v(g.date))}</strong> vs ${esc(v(g.opponent))} (${esc(v(g.location))})<br>
+        Final: Michigan ${v(g.michigan_score)} – ${v(g.opponent_score)} ${esc(v(g.opponent))}</p>`;
+      // Team stats table
+      const ts = d.team_stats || {};
+      const m = ts.michigan || {};
+      const o = ts.opponent || {};
+      document.getElementById("last-game-team-stats").innerHTML = `
+        <table>
+          <thead><tr><th>Category</th><th class="number">Michigan</th><th class="number">${esc(v(g.opponent))}</th></tr></thead>
+          <tbody>
+            <tr><td>Time of Possession</td><td class="number">${esc(v(m.time_of_possession))}</td><td class="number">${esc(v(o.time_of_possession))}</td></tr>
+            <tr><td>Penalties (Yards)</td><td class="number">${esc(v(m.penalties))} (${v(m.penalty_yards)})</td><td class="number">${esc(v(o.penalties))} (${v(o.penalty_yards)})</td></tr>
+            <tr><td>First Downs</td><td class="number">${v(m.first_downs)}</td><td class="number">${v(o.first_downs)}</td></tr>
+            <tr><td>Total Yards</td><td class="number">${v(m.total_yards)}</td><td class="number">${v(o.total_yards)}</td></tr>
+            <tr><td>Passing Yards</td><td class="number">${v(m.passing_yards)}</td><td class="number">${v(o.passing_yards)}</td></tr>
+            <tr><td>Rushing Yards</td><td class="number">${v(m.rushing_yards)}</td><td class="number">${v(o.rushing_yards)}</td></tr>
+            <tr><td>Turnovers</td><td class="number">${v(m.turnovers)}</td><td class="number">${v(o.turnovers)}</td></tr>
+          </tbody>
+        </table>`;
+      simpleTable("last-game-passing", [
+        {label: "Player", key: "player"},
+        {label: "Comp/Att", num: true, fmt: r => `${v(r.completions)}/${v(r.attempts)}`},
+        {label: "Yards", key: "yards", num: true},
+        {label: "TD", key: "td", num: true},
+        {label: "INT", key: "int", num: true}
+      ], d.passing);
+      simpleTable("last-game-rushing", [
+        {label: "Player", key: "player"},
+        {label: "Carries", key: "carries", num: true},
+        {label: "Yards", key: "yards", num: true},
+        {label: "Avg", key: "average", num: true},
+        {label: "TD", key: "td", num: true}
+      ], d.rushing);
+      simpleTable("last-game-receiving", [
+        {label: "Player", key: "player"},
+        {label: "Rec", key: "receptions", num: true},
+        {label: "Yards", key: "yards", num: true},
+        {label: "Avg", key: "average", num: true},
+        {label: "TD", key: "td", num: true}
+      ], d.receiving);
+      simpleTable("last-game-defense", [
+        {label: "Player", key: "player"},
+        {label: "Tackles", key: "tackles", num: true},
+        {label: "Sacks", key: "sacks", num: true},
+        {label: "INT", key: "interceptions", num: true}
+      ], d.defense);
+      simpleTable("last-game-kicking", [
+        {label: "Player", key: "player"},
+        {label: "FG Made/Att", num: true, fmt: r => `${v(r.fg_made)}/${v(r.fg_att)}`},
+        {label: "XP Made/Att", num: true, fmt: r => `${v(r.xp_made)}/${v(r.xp_att)}`},
+        {label: "Points", key: "points", num: true}
+      ], d.kicking);
+    });
+
+    // Season-to-Date
+    loadJSON("data/season/season-to-date.json").then(d => {
+      if (isPlaceholder(d)) {
+        ["season-team-stats", "season-passing", "season-rushing", "season-receiving", "season-defense", "season-kicking", "season-results"].forEach(id => placeholderMsg(id, "Season-to-Date stats will be added soon."));
+        return;
+      }
+      // Team season totals
+      const team = d.team || {};
+      document.getElementById("season-team-stats").innerHTML = `
+        <table>
+          <thead><tr><th>Category</th><th class="number">Total</th><th class="number">Average</th></tr></thead>
+          <tbody>
+            <tr><td>Points For</td><td class="number">${v(team.points_for)}</td><td class="number">${v(team.points_for_avg)}</td></tr>
+            <tr><td>Points Against</td><td class="number">${v(team.points_against)}</td><td class="number">${v(team.points_against_avg)}</td></tr>
+            <tr><td>Total Yards</td><td class="number">${v(team.total_yards)}</td><td class="number">${v(team.total_yards_avg)}</td></tr>
+            <tr><td>Passing Yards</td><td class="number">${v(team.passing_yards)}</td><td class="number">${v(team.passing_yards_avg)}</td></tr>
+            <tr><td>Rushing Yards</td><td class="number">${v(team.rushing_yards)}</td><td class="number">${v(team.rushing_yards_avg)}</td></tr>
+            <tr><td>Time of Possession</td><td class="number">${esc(v(team.time_of_possession))}</td><td class="number">${esc(v(team.time_of_possession_avg))}</td></tr>
+            <tr><td>Penalties (Yards)</td><td class="number">${v(team.penalties)} (${v(team.penalty_yards)})</td><td class="number">${v(team.penalties_avg)} (${v(team.penalty_yards_avg)})</td></tr>
+          </tbody>
+        </table>`;
+      simpleTable("season-passing", [
+        {label: "Player", key: "player"},
+        {label: "Comp/Att", num: true, fmt: r => `${v(r.completions)}/${v(r.attempts)}`},
+        {label: "Yards", key: "yards", num: true},
+        {label: "TD", key: "td", num: true},
+        {label: "INT", key: "int", num: true}
+      ], d.passing);
+      simpleTable("season-rushing", [
+        {label: "Player", key: "player"},
+        {label: "Carries", key: "carries", num: true},
+        {label: "Yards", key: "yards", num: true},
+        {label: "Avg", key: "average", num: true},
+        {label: "TD", key: "td", num: true}
+      ], d.rushing);
+      simpleTable("season-receiving", [
+        {label: "Player", key: "player"},
+        {label: "Rec", key: "receptions", num: true},
+        {label: "Yards", key: "yards", num: true},
+        {label: "Avg", key: "average", num: true},
+        {label: "TD", key: "td", num: true}
+      ], d.receiving);
+      simpleTable("season-defense", [
+        {label: "Player", key: "player"},
+        {label: "Tackles", key: "tackles", num: true},
+        {label: "Sacks", key: "sacks", num: true},
+        {label: "INT", key: "interceptions", num: true}
+      ], d.defense);
+      simpleTable("season-kicking", [
+        {label: "Player", key: "player"},
+        {label: "FG Made/Att", num: true, fmt: r => `${v(r.fg_made)}/${v(r.fg_att)}`},
+        {label: "XP Made/Att", num: true, fmt: r => `${v(r.xp_made)}/${v(r.xp_att)}`},
+        {label: "Points", key: "points", num: true}
+      ], d.kicking);
+      simpleTable("season-results", [
+        {label: "Date", key: "date"},
+        {label: "Opponent", key: "opponent"},
+        {label: "W/L", key: "result"},
+        {label: "Score", key: "score"}
+      ], d.results);
+    });
+
+    // Big Ten Standings
+    loadJSON("data/season/big-ten-standings.json").then(d => {
+      if (isPlaceholder(d) || !d.standings || d.standings.length === 0) {
+        placeholderMsg("big-ten-standings", "Big Ten Standings will be added soon.");
+        return;
+      }
+      simpleTable("big-ten-standings", [
+        {label: "Team", key: "team"},
+        {label: "Conf W–L", key: "conference_record", num: true},
+        {label: "Overall W–L", key: "overall_record", num: true},
+        {label: "Streak", key: "streak"},
+        {label: "PF", key: "points_for", num: true},
+        {label: "PA", key: "points_against", num: true}
+      ], d.standings);
+    });
+  </script>
 </body>
 </html>

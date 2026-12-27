@@ -1,0 +1,38 @@
+{
+  "status": "schema-placeholder",
+  "note": "Schema/example structure only. Values are empty or placeholders. Real verified 2026 stats will be populated by Grok Bot after Phase 5 layout approval. Do not invent statistics.",
+  "game": {
+    "date": "",
+    "opponent": "",
+    "location": "",
+    "michigan_score": null,
+    "opponent_score": null
+  },
+  "team_stats": {
+    "michigan": {
+      "time_of_possession": "",
+      "penalties": null,
+      "penalty_yards": null,
+      "first_downs": null,
+      "total_yards": null,
+      "passing_yards": null,
+      "rushing_yards": null,
+      "turnovers": null
+    },
+    "opponent": {
+      "time_of_possession": "",
+      "penalties": null,
+      "penalty_yards": null,
+      "first_downs": null,
+      "total_yards": null,
+      "passing_yards": null,
+      "rushing_yards": null,
+      "turnovers": null
+    }
+  },
+  "passing": [],
+  "rushing": [],
+  "receiving": [],
+  "defense": [],
+  "kicking": []
+}
