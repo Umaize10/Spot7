@@ -1,5 +1,151 @@
 {
-  "status": "schema-placeholder",
-  "note": "Schema/example structure only. Values are empty or placeholders. Real verified 2026 Big Ten standings will be populated by Grok Bot after Phase 5 layout approval. Do not invent statistics.",
-  "standings": []
+  "season": "2026",
+  "season_status": "Final",
+  "source": "ESPN Big Ten standings (site.web.api.espn.com standings, group 5, 2026); Michigan row cross-checked with U-M official statistics",
+  "standings": [
+    {
+      "team": "Iowa",
+      "conference_record": "7-2",
+      "overall_record": "11-2",
+      "streak": "W6",
+      "points_for": 368,
+      "points_against": 165
+    },
+    {
+      "team": "Indiana",
+      "conference_record": "7-2",
+      "overall_record": "11-3",
+      "streak": "L1",
+      "points_for": 436,
+      "points_against": 218
+    },
+    {
+      "team": "UCLA",
+      "conference_record": "7-2",
+      "overall_record": "10-3",
+      "streak": "L3",
+      "points_for": 371,
+      "points_against": 235
+    },
+    {
+      "team": "USC",
+      "conference_record": "6-3",
+      "overall_record": "9-3",
+      "streak": "W2",
+      "points_for": 385,
+      "points_against": 276
+    },
+    {
+      "team": "Washington",
+      "conference_record": "5-4",
+      "overall_record": "9-4",
+      "streak": "W4",
+      "points_for": 359,
+      "points_against": 285
+    },
+    {
+      "team": "Ohio State",
+      "conference_record": "6-3",
+      "overall_record": "8-4",
+      "streak": "W1",
+      "points_for": 422,
+      "points_against": 215
+    },
+    {
+      "team": "Oregon",
+      "conference_record": "6-3",
+      "overall_record": "8-4",
+      "streak": "L1",
+      "points_for": 410,
+      "points_against": 246
+    },
+    {
+      "team": "Wisconsin",
+      "conference_record": "6-3",
+      "overall_record": "8-4",
+      "streak": "W2",
+      "points_for": 311,
+      "points_against": 186
+    },
+    {
+      "team": "Northwestern",
+      "conference_record": "4-5",
+      "overall_record": "8-5",
+      "streak": "W2",
+      "points_for": 366,
+      "points_against": 253
+    },
+    {
+      "team": "Nebraska",
+      "conference_record": "4-5",
+      "overall_record": "7-5",
+      "streak": "L1",
+      "points_for": 341,
+      "points_against": 208
+    },
+    {
+      "team": "Penn State",
+      "conference_record": "4-5",
+      "overall_record": "7-5",
+      "streak": "W1",
+      "points_for": 353,
+      "points_against": 239
+    },
+    {
+      "team": "Illinois",
+      "conference_record": "4-5",
+      "overall_record": "7-6",
+      "streak": "W1",
+      "points_for": 339,
+      "points_against": 308
+    },
+    {
+      "team": "Michigan",
+      "conference_record": "3-6",
+      "overall_record": "6-6",
+      "streak": "L1",
+      "points_for": 201,
+      "points_against": 238
+    },
+    {
+      "team": "Minnesota",
+      "conference_record": "4-5",
+      "overall_record": "6-7",
+      "streak": "L2",
+      "points_for": 264,
+      "points_against": 309
+    },
+    {
+      "team": "Maryland",
+      "conference_record": "2-7",
+      "overall_record": "4-8",
+      "streak": "L2",
+      "points_for": 320,
+      "points_against": 365
+    },
+    {
+      "team": "Michigan State",
+      "conference_record": "2-7",
+      "overall_record": "4-8",
+      "streak": "W1",
+      "points_for": 220,
+      "points_against": 299
+    },
+    {
+      "team": "Purdue",
+      "conference_record": "2-7",
+      "overall_record": "3-9",
+      "streak": "L6",
+      "points_for": 296,
+      "points_against": 402
+    },
+    {
+      "team": "Rutgers",
+      "conference_record": "2-7",
+      "overall_record": "3-9",
+      "streak": "L1",
+      "points_for": 278,
+      "points_against": 372
+    }
+  ]
 }

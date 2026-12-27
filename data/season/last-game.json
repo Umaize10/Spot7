@@ -1,38 +1,225 @@
 {
-  "status": "schema-placeholder",
-  "note": "Schema/example structure only. Values are empty or placeholders. Real verified 2026 stats will be populated by Grok Bot after Phase 5 layout approval. Do not invent statistics.",
+  "season": "2026",
+  "season_status": "Final",
+  "note": "Final game of the 2026 season (Michigan finished 6-6 and did not play a bowl game).",
+  "source": "University of Michigan official football statistics archive game stats (statsarchive.ath.umich.edu, gkey 903), cross-checked with ESPN box score",
   "game": {
-    "date": "",
-    "opponent": "",
-    "location": "",
-    "michigan_score": null,
-    "opponent_score": null
+    "date": "November 28, 2026",
+    "opponent": "Ohio State",
+    "location": "Away – Columbus, Ohio",
+    "michigan_score": 0,
+    "opponent_score": 45
   },
   "team_stats": {
     "michigan": {
-      "time_of_possession": "",
-      "penalties": null,
-      "penalty_yards": null,
-      "first_downs": null,
-      "total_yards": null,
-      "passing_yards": null,
-      "rushing_yards": null,
-      "turnovers": null
+      "time_of_possession": "24:39",
+      "penalties": 8,
+      "penalty_yards": 77,
+      "first_downs": 7,
+      "total_yards": 150,
+      "passing_yards": 86,
+      "rushing_yards": 64,
+      "turnovers": 1
     },
     "opponent": {
-      "time_of_possession": "",
-      "penalties": null,
-      "penalty_yards": null,
-      "first_downs": null,
-      "total_yards": null,
-      "passing_yards": null,
-      "rushing_yards": null,
-      "turnovers": null
+      "time_of_possession": "35:21",
+      "penalties": 5,
+      "penalty_yards": 40,
+      "first_downs": 26,
+      "total_yards": 484,
+      "passing_yards": 253,
+      "rushing_yards": 231,
+      "turnovers": 0
     }
   },
-  "passing": [],
-  "rushing": [],
-  "receiving": [],
-  "defense": [],
-  "kicking": []
+  "passing": [
+    {
+      "player": "Bryce Underwood",
+      "completions": 9,
+      "attempts": 17,
+      "yards": 86,
+      "td": 0,
+      "int": 1
+    }
+  ],
+  "rushing": [
+    {
+      "player": "Savion Hiter",
+      "carries": 20,
+      "yards": 52,
+      "average": 2.6,
+      "td": 0
+    },
+    {
+      "player": "Bryce Underwood",
+      "carries": 7,
+      "yards": 12,
+      "average": 1.7,
+      "td": 0
+    }
+  ],
+  "receiving": [
+    {
+      "player": "Andrew Marsh",
+      "receptions": 3,
+      "yards": 36,
+      "average": 12.0,
+      "td": 0
+    },
+    {
+      "player": "Mason Bonner",
+      "receptions": 1,
+      "yards": 21,
+      "average": 21.0,
+      "td": 0
+    },
+    {
+      "player": "Hogan Hansen",
+      "receptions": 1,
+      "yards": 19,
+      "average": 19.0,
+      "td": 0
+    },
+    {
+      "player": "Channing Goodwin",
+      "receptions": 2,
+      "yards": 9,
+      "average": 4.5,
+      "td": 0
+    },
+    {
+      "player": "Deakon Tonielli",
+      "receptions": 1,
+      "yards": 5,
+      "average": 5.0,
+      "td": 0
+    },
+    {
+      "player": "Jordan Marshall",
+      "receptions": 1,
+      "yards": -4,
+      "average": -4.0,
+      "td": 0
+    }
+  ],
+  "defense": [
+    {
+      "player": "Chris Bracy",
+      "tackles": 11,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Trey Pierce",
+      "tackles": 7,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Zeke Berry",
+      "tackles": 6,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Jyaire Hill",
+      "tackles": 5,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Troy Bowles",
+      "tackles": 5,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Enow Etta",
+      "tackles": 4,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Mason Curtis",
+      "tackles": 4,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Smith Snowden",
+      "tackles": 3,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Nathaniel Staehling",
+      "tackles": 3,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Jeremiah Earby",
+      "tackles": 3,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Aisea Moa",
+      "tackles": 3,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Bobby Kanka",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Max Alford",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Tariq Boney",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "John Henry Daley",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Benny Patterson",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Jacob Oden",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    },
+    {
+      "player": "Jonah Lea'ea",
+      "tackles": 1,
+      "sacks": 0.0,
+      "interceptions": 0
+    }
+  ],
+  "kicking": [
+    {
+      "player": "Jacob Baggett",
+      "fg_made": 0,
+      "fg_att": 1,
+      "xp_made": 0,
+      "xp_att": 0,
+      "points": 0
+    }
+  ]
 }
