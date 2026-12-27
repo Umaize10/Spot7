@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "Bentley Historical Library + MGoBlue + Wikipedia",
+    "date_compiled": "2026-12-26"
+  },
+  "national_titles": [
+    {"year": 1997, "coach": "Lloyd Carr", "record": "12-0", "notes": "Shared national title"},
+    {"year": 2023, "coach": "Jim Harbaugh", "record": "15-0", "notes": "CFP National Champions"}
+  ],
+  "heisman": [
+    {"year": 1997, "player": "Charles Woodson", "position": "DB", "notes": "Only Michigan Heisman winner in era"}
+  ],
+  "conference_titles_since_1969": "Multiple under Schembechler (13), Carr (5), Harbaugh (3), etc. - full list on Bentley page"
+}

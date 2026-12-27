@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "source": "Wikipedia Michigan statistical leaders + MLive + MGoBlue",
+    "date_compiled": "2026-12-26",
+    "notes": "Tackles and sacks from historical records. Interceptions and punting partially verified. Sack tracking consistent from ~1980s."
+  },
+  "tackles": [
+    {"rank": 1, "player": "Ron Simpkins", "tackles": 516, "years": "1976-1979"},
+    {"rank": 2, "player": "Jarrett Irons", "tackles": 440, "years": "1993-1996"},
+    {"rank": 3, "player": "Erick Anderson", "tackles": 428, "years": "1988-1991"},
+    {"rank": 4, "player": "Paul Girgash", "tackles": 414, "years": "1979-1982"},
+    {"rank": 5, "player": "Mike Mallory", "tackles": 396, "years": "1982-1985"}
+  ],
+  "interceptions": [
+    {"rank": 1, "player": "Tom Curtis", "ints": 25, "years": "1967-1969"},
+    {"rank": 2, "player": "Charles Woodson", "ints": 18, "years": "1995-1997"},
+    {"rank": 3, "player": "Wally Teninga", "ints": 13, "years": "1945-1949"},
+    {"rank": 4, "player": "Gene Derricotte", "ints": 12, "years": "1944-1948"},
+    {"rank": 5, "player": "Brad Cochran", "ints": 12, "years": "1982-1985"}
+  ],
+  "sacks": [
+    {"rank": 1, "player": "Mark Messner", "sacks": 36.0, "years": "1985-1988"},
+    {"rank": 2, "player": "Brandon Graham", "sacks": 29.5, "years": "2006-2009"},
+    {"rank": 3, "player": "James Hall", "sacks": 25.0, "years": "1996-1999"},
+    {"rank": 4, "player": "Chris Hutchinson", "sacks": 24.0, "years": "1989-1992"},
+    {"rank": 5, "player": "Jason Horn", "sacks": 24.0, "years": "1992-1995"}
+  ],
+  "punting": {
+    "note": "unverified - min-punts qualifier required; full list not extracted in this pass",
+    "status": "unverified"
+  }
+}
