@@ -5,7 +5,7 @@
       "Official U-M cumulative season statistics, game attendance, 2023, 2024 and 2026"
     ],
     "date_compiled": "2026-12-27",
-    "notes": "Top 10 home crowds at Michigan Stadium, split into pre-2015 (official capacity 109,901) and 2015 and beyond (capacity 107,601 after removal of about 2,300 seats for aisle widening and handrails). The pre-2015 list is from 2010–2014. No home game from 2023 through 2026 reached the pre-2015 No. 10 figure of 113,016 (largest since 2022: 111,373 vs. Ohio State, Nov. 29, 2025)."
+    "notes": "Top 10 home crowds at Michigan Stadium, split into Pre-2015 (official capacity 109,901) and 2015 and Beyond (official capacity 107,601 after 2,300 seats were removed for aisle widening and the addition of handrails). The Pre-2015 list is from 2010–2014 and is kept unchanged. The 2015 and Beyond list covers Michigan Stadium home games from 2015 through 2026 (away, neutral-site, Big Ten Championship, and bowl games excluded). Penn State (November 3, 2018) and Army (September 7, 2019) tied at 111,747; the earlier date is listed first."
   },
   "top10": [
     {
@@ -79,5 +79,76 @@
       "result": "W 42-17"
     }
   ],
-  "top10_2015_plus": []
+  "top10_2015_plus": [
+    {
+      "rank": 1,
+      "attendance": 112432,
+      "date": "October 7, 2017",
+      "opponent": "Michigan State",
+      "result": "L 10-14"
+    },
+    {
+      "rank": 2,
+      "attendance": 112071,
+      "date": "November 30, 2019",
+      "opponent": "Ohio State",
+      "result": "L 27-56"
+    },
+    {
+      "rank": 3,
+      "attendance": 112028,
+      "date": "November 25, 2017",
+      "opponent": "Ohio State",
+      "result": "L 20-31"
+    },
+    {
+      "rank": 4,
+      "attendance": 111909,
+      "date": "October 26, 2019",
+      "opponent": "Notre Dame",
+      "result": "W 45-14"
+    },
+    {
+      "rank": 5,
+      "attendance": 111846,
+      "date": "October 1, 2016",
+      "opponent": "Wisconsin",
+      "result": "W 14-7"
+    },
+    {
+      "rank": 6,
+      "attendance": 111829,
+      "date": "November 28, 2015",
+      "opponent": "Ohio State",
+      "result": "L 13-42"
+    },
+    {
+      "rank": 7,
+      "attendance": 111747,
+      "date": "November 3, 2018",
+      "opponent": "Penn State",
+      "result": "W 42-7"
+    },
+    {
+      "rank": 8,
+      "attendance": 111747,
+      "date": "September 7, 2019",
+      "opponent": "Army",
+      "result": "W 24-21"
+    },
+    {
+      "rank": 9,
+      "attendance": 111740,
+      "date": "October 17, 2015",
+      "opponent": "Michigan State",
+      "result": "L 23-27"
+    },
+    {
+      "rank": 10,
+      "attendance": 111519,
+      "date": "October 5, 2019",
+      "opponent": "Iowa",
+      "result": "W 10-3"
+    }
+  ]
 }
