@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "source": "MGoBlue stats leaders (Points column) + Wikipedia statistical leaders",
+    "date_compiled": "2026-12-26",
+    "notes": "Primary kickers inferred from scoring leaders. Full FG/PAT details for most seasons unverified."
+  },
+  "seasons": [
+    {"season": 1994, "primary_kicker": "Remy Hamilton", "fg_made": 25, "points": "unverified"},
+    {"season": 1995, "primary_kicker": "Remy Hamilton", "fg_made": 19, "points": "unverified"},
+    {"season": 1997, "primary_kicker": "Kraig Baker", "points": 77, "status": "scoring leader"},
+    {"season": 1998, "primary_kicker": "Jay Feely", "points": 91, "status": "scoring leader"},
+    {"season": 2004, "primary_kicker": "Garrett Rivas", "points": 94, "status": "scoring leader"},
+    {"season": 2005, "primary_kicker": "Garrett Rivas", "points": 90, "status": "scoring leader"},
+    {"season": 2006, "primary_kicker": "Garrett Rivas", "points": 93, "status": "scoring leader"},
+    {"season": 2012, "primary_kicker": "Brendan Gibbons", "points": 93, "status": "scoring leader"},
+    {"season": 2013, "primary_kicker": "Brendan Gibbons", "points": 89, "status": "scoring leader"},
+    {"season": 2015, "primary_kicker": "Kenny Allen", "points": 100, "status": "scoring leader"},
+    {"season": 2016, "primary_kicker": "Kenny Allen", "points": 110, "status": "scoring leader"},
+    {"season": 2018, "primary_kicker": "Quinn Nordin", "points": 78, "status": "scoring leader"},
+    {"season": 2021, "primary_kicker": "Jake Moody", "points": 125, "fg_made": 23, "status": "scoring leader"},
+    {"season": 2022, "primary_kicker": "Jake Moody", "points": 147, "fg_made": 29, "status": "scoring leader"},
+    {"season": 2024, "primary_kicker": "Dominic Zvada", "points": 89, "status": "scoring leader"},
+    {"season": 2025, "primary_kicker": "Dominic Zvada", "points": 94, "status": "scoring leader"}
+  ]
+}
