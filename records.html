@@ -25,8 +25,11 @@
   </nav>
   <main>
     <h2>Records</h2>
-    <h3>Top 10 Home Attendance</h3>
+    <p>Ahead of the 2015 season, 2,300 seats were removed from Michigan Stadium for aisle widening and the addition of handrails, reducing official capacity from 109,901 to 107,601. Crowds from 2015 onward are tracked separately from pre-2015 crowds.</p>
+    <h3>Top 10 Home Attendance (Pre-2015)</h3>
     <div id="attendance-table"></div>
+    <h3>Top 10 Home Attendance (2015 and Beyond)</h3>
+    <div id="attendance-2015-table"></div>
     <p class="footnote" id="attendance-notes"></p>
     <h3>Top 5 Career Tackles</h3>
     <div id="tackles-table"></div>
@@ -75,12 +78,25 @@
       else el.innerHTML = arr.map(n => '<p class="footnote">' + esc(n) + "</p>").join("");
     }
 
+    const attendanceCols = [
+      {label: "Rank", key: "rank", num: true},
+      {label: "Attendance", key: "attendance", num: true, fmt: r => num(r.attendance)},
+      {label: "Date", key: "date"},
+      {label: "Opponent", key: "opponent"},
+      {label: "Result/Score", key: "result"}
+    ];
+
     loadJSON("data/historical/attendance-top10.json").then(d => {
       if (!d || !d.top10) return showError("attendance-table", "Attendance data could not be loaded.");
-      table("attendance-table", [
-        {label: "Rank", key: "rank", num: true}, {label: "Attendance", key: "attendance", num: true, fmt: r => num(r.attendance)},
-        {label: "Date", key: "date"}, {label: "Opponent", key: "opponent"}, {label: "Result/Score", key: "result"}
-      ], d.top10);
+      table("attendance-table", attendanceCols, d.top10);
+
+      const el2015 = document.getElementById("attendance-2015-table");
+      if (!d.top10_2015_plus || !Array.isArray(d.top10_2015_plus) || d.top10_2015_plus.length === 0) {
+        el2015.innerHTML = '<p class="footnote">Data for 2015 and beyond will be populated from official U-M / Bentley Historical Library records.</p>';
+      } else {
+        table("attendance-2015-table", attendanceCols, d.top10_2015_plus);
+      }
+
       notes("attendance-notes", d.metadata && d.metadata.notes);
     });
 

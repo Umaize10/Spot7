@@ -4,8 +4,8 @@
       "Bentley Historical Library season pages, home-game attendance, 1969-2022 and 2025",
       "Official U-M cumulative season statistics, game attendance, 2023, 2024 and 2026"
     ],
-    "date_compiled": "2026-12-26",
-    "notes": "Top 10 home crowds at Michigan Stadium, 1969-2026. No home game from 2023 through 2026 reached the No. 10 figure (largest since 2022: 111,373 vs. Ohio State, Nov. 29, 2025)."
+    "date_compiled": "2026-12-27",
+    "notes": "Top 10 home crowds at Michigan Stadium, split into pre-2015 (official capacity 109,901) and 2015 and beyond (capacity 107,601 after removal of about 2,300 seats for aisle widening and handrails). The pre-2015 list is from 2010–2014. No home game from 2023 through 2026 reached the pre-2015 No. 10 figure of 113,016 (largest since 2022: 111,373 vs. Ohio State, Nov. 29, 2025)."
   },
   "top10": [
     {
@@ -78,5 +78,6 @@
       "opponent": "Iowa",
       "result": "W 42-17"
     }
-  ]
+  ],
+  "top10_2015_plus": []
 }
