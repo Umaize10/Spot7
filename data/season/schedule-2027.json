@@ -3,8 +3,110 @@
     "season": 2027,
     "date_compiled": "2026-12-28",
     "last_checked": "2026-12-28",
-    "sources": [],
-    "notes": "Times and networks are TBD until announced. Updated as the schedule is finalized."
+    "sources": [
+      "https://mgoblue.com/sports/2017/6/16/football-future-schedules",
+      "https://fbschedules.com/ncaa/michigan/",
+      "https://texaslonghorns.com/news/2026/12/16/footballs-2027-schedule-announced",
+      "https://www.detroitnews.com/story/sports/college/university-michigan/wolverines/2026/12/17/2027-michigan-football-schedule/93282397007/"
+    ],
+    "notes": "Dates, times, and networks show TBD until announced. Updated as the schedule is finalized."
   },
-  "games": []
+  "games": [
+    {
+      "date": "August 28, 2027",
+      "time": "TBD",
+      "opponent": "Buffalo",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "September 4, 2027",
+      "time": "TBD",
+      "opponent": "Texas",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "September 11, 2027",
+      "time": "TBD",
+      "opponent": "Eastern Michigan",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Illinois",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Ohio State",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Oregon",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Rutgers",
+      "home_away": "home",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Indiana",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Iowa",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Michigan State",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "Penn State",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    },
+    {
+      "date": "TBD",
+      "time": "TBD",
+      "opponent": "UCLA",
+      "home_away": "away",
+      "site": null,
+      "network": "TBD"
+    }
+  ]
 }
