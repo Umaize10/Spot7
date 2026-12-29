@@ -31,21 +31,61 @@
         <p>University of Michigan Football · 1969 to Present</p>
       </div>
     </div>
-    <section class="highlights">
-      <h2>Highlights</h2>
-      <ul>
-        <li><a href="this-season.html">This Season</a> — Last Game, Season-to-Date Stats, Big Ten Standings</li>
-        <li><a href="quarterbacks.html">Quarterbacks</a> — Starting Quarterbacks (1969–Present)</li>
-        <li><a href="rushing-receiving.html">Rushing &amp; Receiving</a> — Top 2 Rushers and Receivers Each Season</li>
-        <li><a href="kickers.html">Kickers</a> — Starting Kickers (1969–Present)</li>
-        <li><a href="coaches.html">Coaches</a> — Head Coaches (1969–Present)</li>
-        <li><a href="records.html">Records</a> — Top 10 Home Attendance, Career Leaders, Program Milestones & Honors</li>
-      </ul>
+    <section class="schedule">
+      <h2>2027 Schedule</h2>
+      <div id="schedule-table"></div>
+      <p class="footnote" id="schedule-notes"></p>
     </section>
   </main>
   <footer>
     <img src="assets/motorhome.jpg" alt="" class="footer-motorhome">
     <div>Spot 7 · Michigan Football Fan Site</div>
   </footer>
+  <script src="js/data-loader.js"></script>
+  <script>
+    const tbd = "TBD";
+    const v = x => (x === null || x === undefined || x === "") ? tbd : x;
+    const esc = x => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    function opponentLabel(g) {
+      const opp = v(g.opponent);
+      if (g.home_away === "home") return "vs. " + opp;
+      if (g.home_away === "away") return "at " + opp;
+      if (g.home_away === "neutral") {
+        const site = v(g.site);
+        return "vs. " + opp + (site !== tbd ? " (" + site + ")" : "");
+      }
+      return opp;
+    }
+
+    function table(id, cols, rows) {
+      const el = document.getElementById(id);
+      if (!rows || rows.length === 0) {
+        el.innerHTML = "<p class=\"footnote\">No games scheduled yet.</p>";
+        return;
+      }
+      let html = "<table><thead><tr>" + cols.map(c => "<th>" + esc(c.label) + "</th>").join("") + "</tr></thead><tbody>";
+      rows.forEach(r => {
+        html += "<tr>" + cols.map(c => "<td>" + esc(c.fmt ? c.fmt(r) : v(r[c.key])) + "</td>").join("") + "</tr>";
+      });
+      el.innerHTML = html + "</tbody></table>";
+    }
+
+    function notes(id, text) {
+      const el = document.getElementById(id);
+      if (el && text) el.textContent = text;
+    }
+
+    loadJSON("data/season/schedule-2027.json").then(d => {
+      if (!d || !d.games) return showError("schedule-table", "Schedule data could not be loaded.");
+      table("schedule-table", [
+        {label: "Date", key: "date"},
+        {label: "Time", key: "time"},
+        {label: "Opponent", fmt: opponentLabel},
+        {label: "Network", key: "network"}
+      ], d.games);
+      notes("schedule-notes", d.metadata && d.metadata.notes);
+    });
+  </script>
 </body>
 </html>
