@@ -194,3 +194,49 @@ footer {
   max-height: 60px;
   border-radius: 4px;
 }
+
+/* Home page schedule: faded overhead view of Michigan Stadium */
+section.schedule {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--light-bg);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+    url("../assets/michigan-stadium-overhead.jpg");
+  background-size: cover;
+  background-position: 44% center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+section.schedule h2 {
+  margin-top: 0;
+  color: var(--michigan-blue);
+}
+
+section.schedule tr:nth-child(even) {
+  background: rgba(244, 246, 248, 0.5);
+}
+
+section.schedule #schedule-notes {
+  margin-bottom: 0.5rem;
+}
+
+section.schedule .photo-credit {
+  margin: 0;
+  text-align: right;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: #404650;
+}
+
+section.schedule .photo-credit a {
+  color: var(--michigan-blue);
+}
+
+@media (max-width: 600px) {
+  section.schedule {
+    padding: 1rem 0.5rem;
+  }
+}
