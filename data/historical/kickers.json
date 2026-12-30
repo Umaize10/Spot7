@@ -256,7 +256,7 @@
       "fg_made": 13,
       "fg_att": 16,
       "fg_pct": 81.2,
-      "longest_fg": null,
+      "longest_fg": 52,
       "xp_made": 21,
       "xp_att": 22,
       "points": 60
@@ -289,7 +289,7 @@
       "fg_made": 4,
       "fg_att": 5,
       "fg_pct": 80.0,
-      "longest_fg": null,
+      "longest_fg": 42,
       "xp_made": 8,
       "xp_att": 8,
       "points": 20
@@ -300,7 +300,7 @@
       "fg_made": 11,
       "fg_att": 16,
       "fg_pct": 68.8,
-      "longest_fg": null,
+      "longest_fg": 53,
       "xp_made": 26,
       "xp_att": 26,
       "points": 59
@@ -311,7 +311,7 @@
       "fg_made": 8,
       "fg_att": 13,
       "fg_pct": 61.5,
-      "longest_fg": null,
+      "longest_fg": 37,
       "xp_made": 18,
       "xp_att": 18,
       "points": 42
@@ -333,7 +333,7 @@
       "fg_made": 18,
       "fg_att": 27,
       "fg_pct": 66.7,
-      "longest_fg": null,
+      "longest_fg": 56,
       "xp_made": 37,
       "xp_att": 38,
       "points": 91
@@ -410,7 +410,7 @@
       "fg_made": 1,
       "fg_att": 1,
       "fg_pct": 100.0,
-      "longest_fg": null,
+      "longest_fg": 47,
       "xp_made": 2,
       "xp_att": 3,
       "points": 5
