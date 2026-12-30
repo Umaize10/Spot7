@@ -278,7 +278,7 @@
       "fg_made": 16,
       "fg_att": 23,
       "fg_pct": 69.6,
-      "longest_fg": null,
+      "longest_fg": 49,
       "xp_made": 30,
       "xp_att": 31,
       "points": 78
@@ -399,7 +399,7 @@
       "fg_made": 8,
       "fg_att": 14,
       "fg_pct": 57.1,
-      "longest_fg": null,
+      "longest_fg": 35,
       "xp_made": 40,
       "xp_att": 41,
       "points": 64
@@ -418,13 +418,13 @@
     {
       "season": 1993,
       "player_name": "Erik Lovell",
-      "fg_made": 1,
-      "fg_att": 1,
-      "fg_pct": 100.0,
+      "fg_made": 0,
+      "fg_att": 0,
+      "fg_pct": null,
       "longest_fg": null,
       "xp_made": 0,
       "xp_att": 0,
-      "points": 3
+      "points": 0
     },
     {
       "season": 1994,
